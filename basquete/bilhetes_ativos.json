@@ -1,142 +1,109 @@
 {
-  "date": "2026-11-20",
-  "sport": "Basquete (NBA - Emirates NBA Cup)",
-  "snapshotId": "FAS_BASKETBALL_2026-11-20_V2_ASIAN_ENGINE",
-  "mode": "PRODUCTION_ASIAN_ELASTIC",
-  "status": "SETTLED",
-  "notes": "GRADE DE 20/11/2026 AUDITADA (CONFERE): 9 jogos da Emirates NBA Cup finalizados. Destaque absoluto para o DESAFIO SOROS BASQUETE que cravou GREEN IMPECÁVEL no Dia 1 (@1.37), alavancando a banca inicial de R$ 10,00 para R$ 13,70! No Bingo da Rodada, acertamos 7 de 9 vencedores (77.8% de acerto). No Bilhete Supremo, faltaram apenas 2.5 pontos no spread dos Lakers (venceram por 106x104, precisava de -4.5).",
-  "auditSummary": {
-    "roundResult": "DESAFIO SOROS 100% GREEN (DIA 1) | 7/9 ACERTOS NO BINGO DA COPA",
-    "sorosDay1Status": "GREEN_CRAVADO_2_DE_2 (@1.37 -> R$ 13,70)",
-    "sorosNextDay": 2,
-    "sorosNextStake": 13.70,
-    "supremoStatus": "MISS_POR_2_PONTOS (Hawks ML ✅, OKC ML ✅, Lakers -4.5 ❌ venceu por 106x104)",
-    "safeStatus": "MISS (Pistons perdeu 102x105 para Toronto)",
-    "attackStatus": "MISS (2 de 3 acertos: Hawks -5.5 ✅, Suns -3.5 ✅, Over Wizards x Bulls ❌)",
-    "roundSweepHits": "7 DE 9 JOGOS ACERTADOS (77.8% de assertividade)"
-  },
-  "placaresOficiais": [
-    "Atlanta Hawks 111 × 97 Charlotte Hornets (Hawks ML ✅, Hawks -5.5 ✅)",
-    "Oklahoma City Thunder 126 × 120 New Orleans Pelicans (Thunder ML ✅)",
-    "Los Angeles Lakers 106 × 104 Sacramento Kings (Lakers ML ✅, Lakers -4.5 ❌ por 2.5 pts)",
-    "Toronto Raptors 105 × 102 Detroit Pistons (Zebra: Raptors venceram)",
-    "Orlando Magic 113 × 111 Brooklyn Nets (Magic ML ✅)",
-    "Phoenix Suns 111 × 101 Utah Jazz (Suns ML ✅, Suns +2.5 ✅, Suns -3.5 ✅)",
-    "Denver Nuggets 133 × 124 Houston Rockets (Nuggets ML ✅, Mais de 216.5 ✅ com 257 pts!)",
-    "Washington Wizards 98 × 94 Chicago Bulls (Wizards venceram / Under total)",
-    "Cleveland Cavaliers 128 × 119 Indiana Pacers (Cavaliers ML ✅)"
-  ],
+  "date": "2026-12-01",
+  "sport": "Basquete (NBA - Regular Season)",
+  "snapshotId": "FAS_BASKETBALL_2026-12-01_V2_1_ASIAN_ENGINE",
+  "mode": "PRODUCTION_ASIAN_ELASTIC_V2_1",
+  "status": "ACTIVE",
+  "notes": "GRADE OFICIAL NBA 01/12/2026 (FAS V2.1): 8 jogos da temporada regular. Aplicada melhoria V2.1: Supremo sem spread negativo apertado (apenas ML de favoritos sólidos em casa), teto de stake calibrado (SAFE R$ 15 > Supremo R$ 5 > Ataque R$ 3 > Bingo R$ 2) e Soros Dia 2 (R$ 13,70) 100% isolado no maior favorito da noite (Knicks ML).",
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO BASQUETE (FAS V2.0 Asian Engine / Tripla Blindada)",
-    "type": "TRIPLA_SUPREMA_NBA",
+    "name": "⭐ BILHETE SUPREMO BASQUETE V2.1 (Dupla ML Pura / Zero Spread Negativo)",
+    "type": "DUPLA_SUPREMA_NBA",
     "sport": "Basquete",
-    "multiplierGlobal": 2.05,
-    "stake": 25.0,
-    "actualReturn": 0.0,
-    "status": "MISS",
+    "multiplierGlobal": 2.21,
+    "stake": 5.0,
+    "potentialReturn": 11.05,
+    "status": "PENDING",
     "selections": [
       {
-        "match": "Charlotte Hornets @ Atlanta Hawks (21:00 BRT)",
-        "competition": "NBA (Emirates NBA Cup)",
-        "market": "Atlanta Hawks Vence (Moneyline)",
-        "odd": 1.30,
-        "status": "HIT",
-        "score": "111x97"
+        "match": "Memphis Grizzlies @ Philadelphia 76ers (21:00 BRT)",
+        "competition": "NBA Regular Season",
+        "market": "Philadelphia 76ers Vence (Moneyline)",
+        "odd": 1.49,
+        "status": "PENDING"
       },
       {
-        "match": "New Orleans Pelicans @ Oklahoma City Thunder (22:00 BRT)",
-        "competition": "NBA (Emirates NBA Cup)",
-        "market": "Oklahoma City Thunder Vence (Moneyline)",
-        "odd": 1.22,
-        "status": "HIT",
-        "score": "126x120"
-      },
-      {
-        "match": "Sacramento Kings @ Los Angeles Lakers (00:00 BRT)",
-        "competition": "NBA (Emirates NBA Cup)",
-        "market": "Los Angeles Lakers -4.5 Spread Alternativo Protegido",
-        "odd": 1.29,
-        "status": "MISS",
-        "score": "106x104 (Lakers venceram por 2 pontos; faltou 2.5)"
+        "match": "LA Clippers @ Phoenix Suns (23:00 BRT)",
+        "competition": "NBA Regular Season",
+        "market": "Phoenix Suns Vence (Moneyline)",
+        "odd": 1.48,
+        "status": "PENDING"
       }
     ]
   },
   "safeTicket": {
-    "name": "🛡️ MÚLTIPLA 1 — SAFE BASQUETE (Stop Points Modulares em 2 Turnos)",
+    "name": "🛡️ MÚLTIPLA 1 — SAFE BASQUETE V2.1 (Stop Points Elásticos em 2 Turnos)",
     "type": "MODULAR_STOP_POINTS",
-    "multiplier": 3.17,
+    "multiplier": 2.97,
     "stake": 15.0,
-    "actualReturn": 0.0,
-    "status": "MISS",
+    "potentialReturn": 44.55,
+    "status": "PENDING",
     "stopPoints": [
       {
-        "stop": "Stop Point 1 (Turno Costa Leste 21:30 BRT)",
-        "subtotalOdd": 1.85,
-        "status": "MISS",
+        "stop": "Stop Point 1 (Turno Costa Leste 21:00/21:30 BRT)",
+        "subtotalOdd": 1.69,
+        "potentialReturn": 25.35,
+        "status": "PENDING",
         "legs": [
-          "Toronto Raptors @ Detroit Pistons: Detroit Pistons Vence (Moneyline @1.32) ➔ MISS (102x105)",
-          "Orlando Magic @ Brooklyn Nets: Orlando Magic Vence (Moneyline @1.40) ➔ HIT (113x111)"
+          "Indiana Pacers @ Cleveland Cavaliers (21:00 BRT): Cavaliers +2.5 Spread Elástico (@1.32)",
+          "Atlanta Hawks @ Miami Heat (21:30 BRT): Mais de 225.5 Pontos Alternativo (@1.28)"
         ]
       },
       {
-        "stop": "Stop Point 2 (Turno Costa Oeste 23:30/00:00 BRT)",
-        "subtotalOdd": 1.71,
-        "status": "HIT",
+        "stop": "Stop Point 2 (Turno Costa Oeste 22:30/00:00 BRT)",
+        "subtotalOdd": 1.76,
+        "status": "PENDING",
         "legs": [
-          "Phoenix Suns @ Utah Jazz: Phoenix Suns +2.5 Spread Elástico (@1.28) ➔ HIT (111x101)",
-          "Houston Rockets @ Denver Nuggets: Mais de 216.5 Pontos Totais (@1.34) ➔ HIT (133x124 = 257 pts)"
+          "Toronto Raptors @ Houston Rockets (22:30 BRT): Houston Rockets Vence (ML @1.38)",
+          "Utah Jazz @ Golden State Warriors (00:00 BRT): Warriors +2.5 Spread Elástico (@1.28)"
         ]
       }
     ]
   },
   "sorosTicket": {
-    "name": "🎯 DESAFIO SOROS BASQUETE — DIA 1 DE 30",
-    "type": "SOROS_DAY_1",
-    "currentDay": 1,
-    "stake": 10.0,
-    "multiplier": 1.37,
-    "potentialReturn": 13.70,
-    "actualReturn": 13.70,
-    "status": "HIT",
-    "notes": "100% GREEN! Dupla âncora bateu com segurança. OKC 126x120 e Lakers 106x104!",
+    "name": "🎯 DESAFIO SOROS BASQUETE — DIA 2 DE 30 [ISOLADO]",
+    "type": "SOROS_DAY_2",
+    "currentDay": 2,
+    "stake": 13.70,
+    "multiplier": 1.33,
+    "potentialReturn": 18.22,
+    "status": "PENDING",
+    "notes": "Isolamento total V2.1: Knicks (-300 / spread -7.5) é o maior favorito da rodada de terça-feira em Chicago.",
     "legs": [
-      "New Orleans Pelicans @ Oklahoma City Thunder: Oklahoma City Thunder Vence (ML @1.22) ➔ HIT (126x120)",
-      "Sacramento Kings @ Los Angeles Lakers: Los Angeles Lakers Vence (ML @1.12) ➔ HIT (106x104)"
+      "New York Knicks @ Chicago Bulls (22:00 BRT): New York Knicks Vence (Moneyline @1.33)"
     ]
   },
   "experimentalTickets": [
     {
-      "name": "⚡ MÚLTIPLA 2 — SUPER ATAQUE BASQUETE (Spreads & Over Trocação)",
+      "name": "⚡ MÚLTIPLA 2 — SUPER ATAQUE BASQUETE V2.1 (Spreads & Trocação)",
       "type": "ATTACK_VALUE",
-      "multiplier": 4.20,
-      "stake": 5.0,
-      "actualReturn": 0.0,
-      "status": "MISS",
+      "multiplier": 4.91,
+      "stake": 3.0,
+      "potentialReturn": 14.73,
+      "status": "PENDING",
       "legs": [
-        "Charlotte Hornets @ Atlanta Hawks: Atlanta Hawks -5.5 Spread (@1.62) ➔ HIT (111x97)",
-        "Washington Wizards @ Chicago Bulls: Mais de 222.5 Pontos Totais (@1.50) ➔ MISS (98x94 = 192)",
-        "Phoenix Suns @ Utah Jazz: Phoenix Suns -3.5 Spread (@1.73) ➔ HIT (111x101)"
+        "Indiana Pacers @ Cleveland Cavaliers (21:00 BRT): Mais de 234.5 Pontos Totais (@1.72)",
+        "New York Knicks @ Chicago Bulls (22:00 BRT): Knicks -5.5 Spread (@1.70)",
+        "LA Clippers @ Phoenix Suns (23:00 BRT): Suns -3.5 Spread (@1.68)"
       ]
     }
   ],
   "roundSweepTicket": {
-    "name": "🎲 MÚLTIPLA 5 — O BINGO DA COPA NBA (Round Sweep 9 Jogos / Odd @41.80)",
-    "type": "ROUND_SWEEP_9_GAMES",
-    "multiplier": 41.80,
+    "name": "🎲 MÚLTIPLA 5 — O BINGO DA RODADA NBA (8 Jogos ML / Sistema 6/8)",
+    "type": "ROUND_SWEEP_8_GAMES",
+    "multiplier": 29.22,
     "stake": 2.0,
-    "actualReturn": 0.0,
-    "status": "MISS",
-    "notes": "7 ACERTOS DE 9 JOGOS (77.8% de acerto nos confrontos da NBA Cup)!",
+    "potentialReturn": 58.44,
+    "status": "PENDING",
+    "notes": "Recomendação Melbet: jogar como Sistema 6/8 ou 7/8 para aproveitar nossa taxa de 77.8% em ML.",
     "selections": [
-      { "match": "Hornets @ Hawks", "market": "Hawks ML", "odd": 1.30, "status": "HIT", "score": "111x97" },
-      { "match": "Raptors @ Pistons", "market": "Pistons ML", "odd": 1.32, "status": "MISS", "score": "102x105" },
-      { "match": "Pacers @ Cavaliers", "market": "Cavaliers ML", "odd": 1.40, "status": "HIT", "score": "128x119" },
-      { "match": "Magic @ Nets", "market": "Magic ML", "odd": 1.40, "status": "HIT", "score": "113x111" },
-      { "match": "Wizards @ Bulls", "market": "Bulls ML", "odd": 1.72, "status": "MISS", "score": "94x98" },
-      { "match": "Pelicans @ Thunder", "market": "Thunder ML", "odd": 1.22, "status": "HIT", "score": "126x120" },
-      { "match": "Suns @ Jazz", "market": "Suns ML", "odd": 1.44, "status": "HIT", "score": "111x101" },
-      { "match": "Rockets @ Nuggets", "market": "Nuggets ML", "odd": 1.78, "status": "HIT", "score": "133x124" },
-      { "match": "Kings @ Lakers", "market": "Lakers ML", "odd": 1.12, "status": "HIT", "score": "106x104" }
+      { "match": "Pacers @ Cavaliers (21:00 BRT)", "market": "Cavaliers ML", "odd": 1.65, "status": "PENDING" },
+      { "match": "Grizzlies @ 76ers (21:00 BRT)", "market": "76ers ML", "odd": 1.49, "status": "PENDING" },
+      { "match": "Hawks @ Heat (21:30 BRT)", "market": "Heat ML", "odd": 1.69, "status": "PENDING" },
+      { "match": "Knicks @ Bulls (22:00 BRT)", "market": "Knicks ML", "odd": 1.33, "status": "PENDING" },
+      { "match": "Raptors @ Rockets (22:30 BRT)", "market": "Rockets ML", "odd": 1.38, "status": "PENDING" },
+      { "match": "Clippers @ Suns (23:00 BRT)", "market": "Suns ML", "odd": 1.48, "status": "PENDING" },
+      { "match": "Jazz @ Warriors (00:00 BRT)", "market": "Warriors ML", "odd": 1.64, "status": "PENDING" },
+      { "match": "Timberwolves @ Blazers (01:00 BRT)", "market": "Blazers ML", "odd": 1.58, "status": "PENDING" }
     ]
   }
 }

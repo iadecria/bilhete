@@ -1,85 +1,121 @@
 {
-  "date": "2026-11-25",
-  "snapshotId": "FAS_FOOTBALL_2026-11-25_V1_CHAMPIONS_MD5_V7_5",
-  "status": "SETTLED",
-  "notes": "GRADE DE 25/11/2026 AUDITADA (CONFERE): Noite de lucros fortes no SUPER ATAQUE V7.5 (@4.19 100% GREEN!), DESAFIO SOROS DIA 2 (@1.42 100% GREEN com R$ 19,60!) e premiação de SISTEMA 6/8 no Improvável! O isolamento absoluto do Soros no Brasileirão funcionou novamente com precisão cirúrgica.",
-  "auditSummary": {
-    "roundResult": "SUPER ATAQUE GREEN (@4.19) + SOROS DIA 2 GREEN (R$ 19,60) + SISTEMA 6/8 PREMIADO",
-    "sorosDay2Status": "GREEN_CRAVADO_1_DE_1 (@1.42 -> R$ 19,60)",
-    "sorosNextDay": 3,
-    "sorosNextStake": 19.60,
-    "attackStatus": "GREEN_CRAVADO_3_DE_3 (@4.19 -> R$ 12,57)",
-    "improvavelStatus": "SISTEMA_6_DE_8_PREMIADO (6 de 8 acertos na Melbet)",
-    "supremoStatus": "MISS (Barcelona ✅, Atlético Madrid ✅, PSG 2x2 Roma ❌)",
-    "safeStatus": "MISS (Liverpool 3x0 ✅, Inter 2x0 ✅, Slavia 0x1 Villarreal ❌)"
+  "date": "2026-12-01",
+  "snapshotId": "FAS_FOOTBALL_2026-12-01_V1_EURO_CUPS_PL_V7_6",
+  "status": "ACTIVE",
+  "mode": "PRODUCTION_V7_6_ANTI_CORRELATION",
+  "notes": "GRADE OFICIAL 01/12/2026 (FAS V7.6 MELBET ENGINE): Terça-feira de Copas Europeias (DFB-Pokal, Coppa Italia, Copa del Rey) + Premier League (Coventry x Ipswich). Aplicadas melhorias V7.6: teto de stake calibrado (SAFE R$ 15 > Supremo R$ 5 > Ataque R$ 3 > Sistema 6/8 R$ 2), zero sobreposição entre Soros/Supremo/SAFE, banimento de W1 seco arriscado no Supremo e Soros Dia 3 (R$ 19,60) 100% isolado no único jogo de liga do dia (Premier League).",
+  "bankrollAllocation": {
+    "safeStake": 15.0,
+    "supremoStake": 5.0,
+    "attackStake": 3.0,
+    "improvavelStake": 2.0,
+    "totalRegularGrade": 25.0,
+    "sorosIsolatedStake": 19.60
   },
-  "placaresOficiais": [
-    "Barcelona 4 × 1 Sabah Baku (Barcelona Over 2.5 ✅)",
-    "Atlético Madrid 2 × 0 Viking FK (Atlético W1 ✅)",
-    "Paris Saint-Germain 2 × 2 AS Roma (Zebra: PSG empatou em casa)",
-    "Club Brugge 0 × 3 Liverpool (Liverpool X2 ✅, Liverpool DNB ✅)",
-    "Inter Milan 2 × 0 VfB Stuttgart (Inter 1X ✅)",
-    "Slavia Praha 0 × 1 Villarreal (Faltou 1 gol para Over 1.5)",
-    "LOSC Lille 2 × 1 Bayern de Munique (Over 2.5 ✅)",
-    "Sporting CP 2 × 2 Manchester United (Over 1.5 ✅)",
-    "Atlético Mineiro 1 × 1 Corinthians (Over 1.5 ✅ - Gol de Cuello aos 90+2')"
-  ],
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO V7.5 — TRIPLA DE ELITE CHAMPIONS",
+    "name": "⭐ BILHETE SUPREMO V7.6 — TRIPLA DE GOLS & IMPOSIÇÃO (ZERO W1 SECO ARRISCADO)",
     "type": "FILE_DO_DIA",
     "sport": "Futebol",
-    "multiplierGlobal": 2.08,
-    "stake": 25.0,
-    "actualReturn": 0.0,
-    "status": "MISS",
+    "multiplierGlobal": 2.04,
+    "stake": 5.0,
+    "potentialReturn": 10.20,
+    "status": "PENDING",
     "selections": [
-      { "match": "Sabah Baku x Barcelona", "market": "Barcelona Vence & Over 1.5", "odd": 1.22, "status": "HIT", "score": "1x4" },
-      { "match": "Atlético Madrid x Viking FK", "market": "Atlético Madrid W1", "odd": 1.16, "status": "HIT", "score": "2x0" },
-      { "match": "Paris Saint-Germain x AS Roma", "market": "PSG W1", "odd": 1.47, "status": "MISS", "score": "2x2" }
+      {
+        "match": "Bayern de Munique x Hertha BSC (16:45 BRT)",
+        "competition": "DFB-Pokal (Oitavas)",
+        "market": "Bayern Vence & Mais de 1.5 Gols",
+        "odd": 1.22,
+        "status": "PENDING"
+      },
+      {
+        "match": "Holstein Kiel x 1. FC Köln (14:00 BRT)",
+        "competition": "DFB-Pokal (Oitavas)",
+        "market": "Total Mais de 1.5 Gols no Jogo",
+        "odd": 1.24,
+        "status": "PENDING"
+      },
+      {
+        "match": "CD Extremadura x Real Betis (17:00 BRT)",
+        "competition": "Copa del Rey (2ª Fase)",
+        "market": "Real Betis Vence & Mais de 1.5 Gols",
+        "odd": 1.35,
+        "status": "PENDING"
+      }
     ]
   },
   "structuredTickets": [
     {
-      "name": "MÚLTIPLA 1 — SAFE ENXUTA V7.5 (Stop Points com DNB / Zero Sobreposição)",
+      "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.6 (Stop Points com DNB / Zero Sobreposição)",
       "type": "SAFE",
       "stake": 15.0,
-      "actualReturn": 0.0,
-      "status": "MISS"
-    },
-    {
-      "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.5 (Gols & Trocação)",
-      "type": "ATTACK",
-      "stake": 3.0,
-      "multiplier": 4.19,
-      "actualReturn": 12.57,
-      "status": "HIT",
-      "legs": [
-        "Sabah Baku 1x4 Barcelona: Barcelona Over 2.5 (@1.75) ➔ HIT",
-        "Lille 2x1 Bayern: Over 2.5 (@1.65) ➔ HIT",
-        "Sporting 2x2 Man Utd: Over 1.5 (@1.45) ➔ HIT"
+      "multiplier": 1.87,
+      "potentialReturn": 28.05,
+      "status": "PENDING",
+      "stopPoints": [
+        {
+          "stop": "Stop Point 1 (Dupla Âncora de Mando @1.56)",
+          "subtotalOdd": 1.56,
+          "potentialReturn": 23.40,
+          "legs": [
+            "VfB Stuttgart x Dynamo Dresden (14:00 BRT - DFB-Pokal): Stuttgart Vence (W1 @1.22)",
+            "Inter de Milão x Genoa (17:00 BRT - Coppa Italia): Inter de Milão Vence (W1 @1.28)"
+          ]
+        },
+        {
+          "stop": "Stop Point 2 — SAÍDA RECOMENDADA COM DNB (@1.87)",
+          "subtotalOdd": 1.87,
+          "potentialReturn": 28.05,
+          "legs": [
+            "Stop Point 1 + Borussia Mönchengladbach x Darmstadt (16:45 BRT - DFB-Pokal): Gladbach Empate Anula Aposta (DNB / Handicap 1 (0) @1.20)"
+          ]
+        }
       ]
     },
     {
-      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.5 (Sistema 6/8 na Melbet)",
+      "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.6 (Gols & Trocação)",
+      "type": "ATTACK",
+      "stake": 3.0,
+      "multiplier": 4.76,
+      "potentialReturn": 14.28,
+      "status": "PENDING",
+      "legs": [
+        "Bayern de Munique x Hertha BSC (16:45 BRT): Total Mais de 3.5 Gols no Jogo (@1.75)",
+        "Holstein Kiel x 1. FC Köln (14:00 BRT): Total Mais de 2.5 Gols no Jogo (@1.68)",
+        "Inter de Milão x Genoa (17:00 BRT): Total Mais de 2.5 Gols no Jogo (@1.62)"
+      ]
+    },
+    {
+      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.6 (Sistema 6/8 na Melbet)",
       "type": "IMPROVAVEL",
-      "stake": 1.0,
-      "multiplier": 24.50,
-      "actualReturn": 7.20,
-      "status": "PARTIAL_WIN_SYSTEM",
-      "notes": "6 de 8 ACERTOS CRAVADOS! Sistema 6/8 premiado na Melbet."
+      "stake": 2.0,
+      "multiplier": 23.60,
+      "potentialReturn": 47.20,
+      "status": "PENDING",
+      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8' (premiou nas 2 últimas rodadas!).",
+      "legs": [
+        "VfB Stuttgart x Dynamo Dresden: Stuttgart Vence & Mais de 1.5 Gols (@1.38)",
+        "Holstein Kiel x 1. FC Köln: Total Mais de 2.5 Gols (@1.68)",
+        "Bayern de Munique x Hertha BSC: Bayern Total Individual Mais de 2.5 Gols (@1.45)",
+        "Borussia Mönchengladbach x Darmstadt: Gladbach Vence (W1 @1.45)",
+        "Inter de Milão x Genoa: Inter Vence & Mais de 1.5 Gols (@1.48)",
+        "Coventry City x Ipswich Town: Total Mais de 1.5 Gols (@1.34)",
+        "CD Extremadura x Real Betis: Real Betis Handicap (-1.5) (@1.58)",
+        "CD Numancia x Athletic Bilbao: Athletic Bilbao Vence & Mais de 1.5 Gols (@1.55)"
+      ]
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO 6 / DIA 2 DE 30",
-    "day": 2,
+    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO 6 / DIA 3 DE 30 [ISOLADO PREMIER LEAGUE]",
+    "day": 3,
     "targetDays": 30,
-    "stake": 13.80,
-    "multiplier": 1.42,
-    "potentialReturn": 19.60,
-    "actualReturn": 19.60,
-    "status": "HIT",
+    "stake": 19.60,
+    "multiplier": 1.34,
+    "potentialReturn": 26.26,
+    "status": "PENDING",
+    "notes": "Isolamento total V7.6: único jogo de Liga Nacional (Premier League, sem rotação de copa). Confronto direto (15º vs 17º) com defesas permeáveis. Faltam 3 greens para o Cofre do Dia 5 (Risco Zero).",
     "legs": [
-      "Atlético Mineiro 1x1 Corinthians: Total Mais de 1.5 Gols (@1.42) ➔ HIT"
+      "Coventry City x Ipswich Town (17:00 BRT - Premier League): Total Mais de 1.5 Gols no Jogo (@1.34)"
     ]
   }
 }
