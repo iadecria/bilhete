@@ -1,153 +1,121 @@
 {
-  "date": "2026-12-01",
-  "snapshotId": "FAS_FOOTBALL_2026-12-01_V1_EURO_CUPS_PL_V7_6",
-  "status": "SETTLED",
-  "mode": "PRODUCTION_V7_6_ANTI_CORRELATION",
-  "notes": "GRADE DE 01/12/2026 AUDITADA (CONFERE V7.6): Estreia vitoriosa da V7.6! DESAFIO SOROS DIA 3 100% GREEN (@1.34 -> R$ 26,26!), BILHETE SUPREMO V7.6 100% GREEN (@2.04 -> R$ 10,20!), SAFE STOP POINT 1 100% GREEN (@1.56 -> R$ 23,40!) e SISTEMA 6/8 PREMIADO PELA 3ª RODADA SEGUIDA (6/8 acertos)!",
-  "auditSummary": {
-    "roundResult": "SOROS DIA 3 GREEN (R$ 26,26) + SUPREMO V7.6 GREEN (@2.04) + SAFE STOP 1 GREEN (@1.56) + SISTEMA 6/8 PREMIADO (6/8)",
-    "sorosDay3Status": "GREEN_CRAVADO_1_DE_1 (@1.34 -> R$ 26,26)",
-    "sorosNextDay": 4,
-    "sorosNextStake": 26.26,
-    "supremoStatus": "GREEN_CRAVADO_3_DE_3 (@2.04 -> R$ 10,20)",
-    "safeStatus": "STOP_1_GREEN (@1.56 -> R$ 23,40) | STOP_2_MISS (Gladbach 1x2 Darmstadt)",
-    "attackStatus": "MISS (2/3: Bayern 6x1 ✅, Kiel 5x2 ✅, Inter 1x0 ❌)",
-    "improvavelStatus": "SISTEMA_6_DE_8_PREMIADO (6 de 8 acertos — 3ª rodada consecutiva)"
-  },
-  "placaresOficiais": [
-    "FC Bayern Munich 6 × 1 Hertha BSC (Bayern & +1.5 ✅, Over 3.5 ✅, Bayern Over 2.5 Ind. ✅)",
-    "VfB Stuttgart 2 × 1 Dynamo Dresden (Stuttgart W1 ✅, Stuttgart & +1.5 ✅)",
-    "Holstein Kiel 5 × 2 1. FC Köln (Over 1.5 ✅, Over 2.5 ✅)",
-    "Borussia Mönchengladbach 1 × 2 SV Darmstadt 98 (Zebra: Darmstadt venceu fora ❌)",
-    "Inter Milan 1 × 0 Genoa (Inter W1 ✅; Over 2.5 ❌, Inter & +1.5 ❌)",
-    "Coventry City 2 × 0 Ipswich Town (Over 1.5 ✅ — Thomas-Asante 42', 88')",
-    "CD Extremadura 1 × 3 Real Betis (Betis & +1.5 ✅, Betis -1.5 AH ✅)",
-    "CD Numancia 0 × 2 Athletic Bilbao (Bilbao & +1.5 ✅)"
-  ],
+  "date": "2026-12-02",
+  "snapshotId": "FAS_FOOTBALL_2026-12-02_V1_PL_BRASILEIRAO_R38_V7_7",
+  "status": "ACTIVE",
+  "mode": "PRODUCTION_V7_7_LEAGUE_PURE_ANTI_CORRELATION",
+  "notes": "GRADE OFICIAL 02/12/2026 (FAS V7.7): Super Quarta de Ligas Puras — Premier League + 38ª e Última Rodada do Brasileirão Série A! Zero jogo de Copa nos bilhetes principais (Escudo Anti-Rotação V7.7). Vetados Arsenal ML (sem Arteta/Saka/Zubimendi vs Brentford) e Man City ML (5 jogos sem vencer). Soros Dia 4 (R$ 26,26) isolado em Anfield buscando vaga no Cofre Risco Zero do Dia 5!",
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
     "attackStake": 3.0,
     "improvavelStake": 2.0,
     "totalRegularGrade": 25.0,
-    "sorosIsolatedStake": 19.60
+    "sorosIsolatedStake": 26.26
   },
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO V7.6 — TRIPLA DE GOLS & IMPOSIÇÃO (ZERO W1 SECO ARRISCADO)",
+    "name": "⭐ BILHETE SUPREMO V7.7 — TRIPLA DE GOLS & IMPOSIÇÃO (ZERO W1 SECO ARRISCADO)",
     "type": "FILE_DO_DIA",
     "sport": "Futebol",
-    "multiplierGlobal": 2.04,
+    "multiplierGlobal": 2.10,
     "stake": 5.0,
-    "potentialReturn": 10.20,
-    "actualReturn": 10.20,
-    "status": "HIT",
+    "potentialReturn": 10.50,
+    "status": "PENDING",
     "selections": [
       {
-        "match": "Bayern de Munique x Hertha BSC (16:45 BRT)",
-        "competition": "DFB-Pokal (Oitavas)",
-        "market": "Bayern Vence & Mais de 1.5 Gols",
-        "odd": 1.22,
-        "status": "HIT",
-        "score": "6x1"
-      },
-      {
-        "match": "Holstein Kiel x 1. FC Köln (14:00 BRT)",
-        "competition": "DFB-Pokal (Oitavas)",
+        "match": "Brentford x Arsenal (17:15 BRT)",
+        "competition": "Premier League",
         "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.24,
-        "status": "HIT",
-        "score": "5x2"
+        "odd": 1.25,
+        "status": "PENDING"
       },
       {
-        "match": "CD Extremadura x Real Betis (17:00 BRT)",
-        "competition": "Copa del Rey (2ª Fase)",
-        "market": "Real Betis Vence & Mais de 1.5 Gols",
-        "odd": 1.35,
-        "status": "HIT",
-        "score": "1x3"
+        "match": "Newcastle x Manchester United (17:15 BRT)",
+        "competition": "Premier League",
+        "market": "Total Mais de 1.5 Gols no Jogo",
+        "odd": 1.22,
+        "status": "PENDING"
+      },
+      {
+        "match": "Palmeiras x Coritiba (21:30 BRT)",
+        "competition": "Brasileirão Série A (38ª Rodada)",
+        "market": "Palmeiras ou Empate (1X) & Mais de 1.5 Gols",
+        "odd": 1.38,
+        "status": "PENDING"
       }
     ]
   },
   "structuredTickets": [
     {
-      "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.6 (Stop Points com DNB / Zero Sobreposição)",
+      "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.7 (Stop Points com DNB / Zero Sobreposição)",
       "type": "SAFE",
       "stake": 15.0,
-      "multiplier": 1.87,
-      "potentialReturn": 28.05,
-      "actualReturnStop1": 23.40,
-      "actualReturnStop2": 0.0,
-      "status": "STOP_1_HIT_STOP_2_MISS",
+      "multiplier": 1.92,
+      "potentialReturn": 28.80,
+      "status": "PENDING",
       "stopPoints": [
         {
-          "stop": "Stop Point 1 (Dupla Âncora de Mando @1.56)",
-          "subtotalOdd": 1.56,
-          "potentialReturn": 23.40,
-          "actualReturn": 23.40,
-          "status": "HIT",
+          "stop": "Stop Point 1 (Dupla Âncora Liga Pura @1.54)",
+          "subtotalOdd": 1.54,
+          "potentialReturn": 23.10,
           "legs": [
-            "VfB Stuttgart 2x1 Dynamo Dresden: Stuttgart Vence (W1 @1.22) ➔ HIT",
-            "Inter de Milão 1x0 Genoa: Inter de Milão Vence (W1 @1.28) ➔ HIT"
+            "Manchester City x Leeds United (16:30 BRT - Premier League): Total Mais de 1.5 Gols (@1.20)",
+            "Flamengo x Chapecoense (21:30 BRT - Brasileirão 38ª Rodada): Flamengo Vence & Mais de 1.5 Gols (@1.28)"
           ]
         },
         {
-          "stop": "Stop Point 2 — SAÍDA RECOMENDADA COM DNB (@1.87)",
-          "subtotalOdd": 1.87,
-          "potentialReturn": 28.05,
-          "actualReturn": 0.0,
-          "status": "MISS",
+          "stop": "Stop Point 2 — EXPANSÃO COM DNB (@1.92)",
+          "subtotalOdd": 1.92,
+          "potentialReturn": 28.80,
           "legs": [
-            "Stop Point 1 ✅ + Borussia Mönchengladbach 1x2 Darmstadt: Gladbach DNB (@1.20) ➔ MISS"
+            "Stop Point 1 + Chelsea x Crystal Palace (16:30 BRT - Premier League): Chelsea Empate Anula Aposta (DNB / Handicap 1 (0) @1.25)"
           ]
         }
       ]
     },
     {
-      "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.6 (Gols & Trocação)",
+      "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.7 (Gols & Trocação)",
       "type": "ATTACK",
       "stake": 3.0,
-      "multiplier": 4.76,
-      "potentialReturn": 14.28,
-      "actualReturn": 0.0,
-      "status": "MISS",
+      "multiplier": 4.40,
+      "potentialReturn": 13.20,
+      "status": "PENDING",
       "legs": [
-        "Bayern de Munique 6x1 Hertha BSC: Total Mais de 3.5 Gols (@1.75) ➔ HIT",
-        "Holstein Kiel 5x2 1. FC Köln: Total Mais de 2.5 Gols (@1.68) ➔ HIT",
-        "Inter de Milão 1x0 Genoa: Total Mais de 2.5 Gols (@1.62) ➔ MISS"
+        "Manchester City x Leeds United (16:30 BRT - Premier League): Total Mais de 2.5 Gols (@1.58)",
+        "Brentford x Arsenal (17:15 BRT - Premier League): Total Mais de 2.5 Gols (@1.72)",
+        "Bayer Leverkusen x RB Leipzig (16:45 BRT - DFB-Pokal): Total Mais de 2.5 Gols (@1.62)"
       ]
     },
     {
-      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.6 (Sistema 6/8 na Melbet)",
+      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.7 (Sistema 6/8 na Melbet — 3x Seguidas Premiado!)",
       "type": "IMPROVAVEL",
       "stake": 2.0,
-      "multiplier": 23.60,
-      "actualReturn": 0.79,
-      "status": "PARTIAL_WIN_SYSTEM",
-      "notes": "6 de 8 ACERTOS CRAVADOS (odd da linha vencedora @11.03; retorno proporcional de 1/28 da stake de R$ 2,00 = R$ 0,79). 3ª rodada seguida premiando no Sistema 6/8!",
+      "multiplier": 31.60,
+      "potentialReturn": 63.20,
+      "status": "PENDING",
+      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8'. Buscando a 4ª premiação consecutiva!",
       "legs": [
-        "VfB Stuttgart 2x1 Dynamo Dresden: Stuttgart Vence & Mais de 1.5 Gols (@1.38) ➔ HIT",
-        "Holstein Kiel 5x2 1. FC Köln: Total Mais de 2.5 Gols (@1.68) ➔ HIT",
-        "Bayern de Munique 6x1 Hertha BSC: Bayern Over 2.5 Individual (@1.45) ➔ HIT",
-        "Borussia Mönchengladbach 1x2 Darmstadt: Gladbach Vence (W1 @1.45) ➔ MISS",
-        "Inter de Milão 1x0 Genoa: Inter Vence & Mais de 1.5 Gols (@1.48) ➔ MISS",
-        "Coventry City 2x0 Ipswich Town: Total Mais de 1.5 Gols (@1.34) ➔ HIT",
-        "CD Extremadura 1x3 Real Betis: Real Betis Handicap (-1.5) (@1.58) ➔ HIT",
-        "CD Numancia 0x2 Athletic Bilbao: Athletic Bilbao Vence & Mais de 1.5 Gols (@1.55) ➔ HIT"
+        "Liverpool x Sunderland (Premier League): Liverpool Vence & Mais de 1.5 Gols (@1.52)",
+        "Manchester City x Leeds United (Premier League): Total Mais de 2.5 Gols (@1.58)",
+        "Chelsea x Crystal Palace (Premier League): Chelsea Vence (W1 @1.64)",
+        "Brentford x Arsenal (Premier League): Total Mais de 2.5 Gols (@1.72)",
+        "Newcastle x Manchester United (Premier League): Total Mais de 2.5 Gols (@1.65)",
+        "Flamengo x Chapecoense (Brasileirão): Flamengo Handicap (-1.5) (@1.55)",
+        "Palmeiras x Coritiba (Brasileirão): Palmeiras Vence (W1 @1.36)",
+        "Bahia x Atlético-MG (Brasileirão): Bahia ou Empate (1X @1.28)"
       ]
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO 6 / DIA 3 DE 30 [ISOLADO PREMIER LEAGUE]",
-    "day": 3,
+    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO 6 / DIA 4 DE 30 [ISOLADO ANFIELD]",
+    "day": 4,
     "targetDays": 30,
-    "stake": 19.60,
-    "multiplier": 1.34,
-    "potentialReturn": 26.26,
-    "actualReturn": 26.26,
-    "status": "HIT",
-    "notes": "100% GREEN CRAVADO! Coventry 2x0 Ipswich (doblete de Thomas-Asante aos 42' e 88'). Isolamento V7.6 em liga nacional brilhou novamente. Avança para o Dia 4 com R$ 26,26!",
+    "stake": 26.26,
+    "multiplier": 1.36,
+    "potentialReturn": 35.71,
+    "status": "PENDING",
+    "notes": "Isolamento total V7.7 em Liga Pura (Premier League). Liverpool em Anfield vs Sunderland (18º / Z-3) sem Meunier (suspenso), Brobbey e Enzo Le Fée. Se bater, avança para o Dia 5 (Cofre R$ 10,00 / Risco Zero Absoluto)!",
     "legs": [
-      "Coventry City 2x0 Ipswich Town (Premier League): Total Mais de 1.5 Gols (@1.34) ➔ HIT"
+      "Liverpool x Sunderland (16:30 BRT - Premier League): Liverpool Vence (W1 @1.36)"
     ]
   }
 }
