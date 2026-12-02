@@ -2,8 +2,8 @@
   "project": "FAS 3 - DESAFIO SOROS 30 DIAS",
   "startDate": "2026-09-25",
   "initialStake": 10.0,
-  "currentStake": 19.60,
-  "currentDay": 3,
+  "currentStake": 26.26,
+  "currentDay": 4,
   "targetDays": 30,
   "status": "ACTIVE",
   "vaultProfit": 10.0,
@@ -434,6 +434,17 @@
       "actualReturn": 19.60,
       "status": "HIT",
       "notes": "100% GREEN no Dia 2! Atlético-MG 1x1 Corinthians (Over 1.5 ✅ com gol de Cuello aos 90+2'). Retorno: R$ 19,60! Avança para o Dia 3 com R$ 19,60!"
+    },
+    {
+      "day": 3,
+      "date": "2026-12-01",
+      "stakeIn": 19.60,
+      "selection": "Coventry City x Ipswich Town (Total Mais de 1.5 Gols no Jogo @1.34 — Premier League [Isolado V7.6])",
+      "odd": 1.34,
+      "potentialReturn": 26.26,
+      "actualReturn": 26.26,
+      "status": "HIT",
+      "notes": "100% GREEN no Dia 3! Coventry 2x0 Ipswich (Over 1.5 ✅ com doblete de Brandon Thomas-Asante aos 42' e 88'). Retorno: R$ 26,26! 3/3 consecutivos no Ciclo 6 — avança para o Dia 4 rumo ao Cofre do Dia 5!"
     }
   ]
 }

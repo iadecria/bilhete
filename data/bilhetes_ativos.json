@@ -1,9 +1,29 @@
 {
   "date": "2026-12-01",
   "snapshotId": "FAS_FOOTBALL_2026-12-01_V1_EURO_CUPS_PL_V7_6",
-  "status": "ACTIVE",
+  "status": "SETTLED",
   "mode": "PRODUCTION_V7_6_ANTI_CORRELATION",
-  "notes": "GRADE OFICIAL 01/12/2026 (FAS V7.6 MELBET ENGINE): Terça-feira de Copas Europeias (DFB-Pokal, Coppa Italia, Copa del Rey) + Premier League (Coventry x Ipswich). Aplicadas melhorias V7.6: teto de stake calibrado (SAFE R$ 15 > Supremo R$ 5 > Ataque R$ 3 > Sistema 6/8 R$ 2), zero sobreposição entre Soros/Supremo/SAFE, banimento de W1 seco arriscado no Supremo e Soros Dia 3 (R$ 19,60) 100% isolado no único jogo de liga do dia (Premier League).",
+  "notes": "GRADE DE 01/12/2026 AUDITADA (CONFERE V7.6): Estreia vitoriosa da V7.6! DESAFIO SOROS DIA 3 100% GREEN (@1.34 -> R$ 26,26!), BILHETE SUPREMO V7.6 100% GREEN (@2.04 -> R$ 10,20!), SAFE STOP POINT 1 100% GREEN (@1.56 -> R$ 23,40!) e SISTEMA 6/8 PREMIADO PELA 3ª RODADA SEGUIDA (6/8 acertos)!",
+  "auditSummary": {
+    "roundResult": "SOROS DIA 3 GREEN (R$ 26,26) + SUPREMO V7.6 GREEN (@2.04) + SAFE STOP 1 GREEN (@1.56) + SISTEMA 6/8 PREMIADO (6/8)",
+    "sorosDay3Status": "GREEN_CRAVADO_1_DE_1 (@1.34 -> R$ 26,26)",
+    "sorosNextDay": 4,
+    "sorosNextStake": 26.26,
+    "supremoStatus": "GREEN_CRAVADO_3_DE_3 (@2.04 -> R$ 10,20)",
+    "safeStatus": "STOP_1_GREEN (@1.56 -> R$ 23,40) | STOP_2_MISS (Gladbach 1x2 Darmstadt)",
+    "attackStatus": "MISS (2/3: Bayern 6x1 ✅, Kiel 5x2 ✅, Inter 1x0 ❌)",
+    "improvavelStatus": "SISTEMA_6_DE_8_PREMIADO (6 de 8 acertos — 3ª rodada consecutiva)"
+  },
+  "placaresOficiais": [
+    "FC Bayern Munich 6 × 1 Hertha BSC (Bayern & +1.5 ✅, Over 3.5 ✅, Bayern Over 2.5 Ind. ✅)",
+    "VfB Stuttgart 2 × 1 Dynamo Dresden (Stuttgart W1 ✅, Stuttgart & +1.5 ✅)",
+    "Holstein Kiel 5 × 2 1. FC Köln (Over 1.5 ✅, Over 2.5 ✅)",
+    "Borussia Mönchengladbach 1 × 2 SV Darmstadt 98 (Zebra: Darmstadt venceu fora ❌)",
+    "Inter Milan 1 × 0 Genoa (Inter W1 ✅; Over 2.5 ❌, Inter & +1.5 ❌)",
+    "Coventry City 2 × 0 Ipswich Town (Over 1.5 ✅ — Thomas-Asante 42', 88')",
+    "CD Extremadura 1 × 3 Real Betis (Betis & +1.5 ✅, Betis -1.5 AH ✅)",
+    "CD Numancia 0 × 2 Athletic Bilbao (Bilbao & +1.5 ✅)"
+  ],
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
@@ -19,28 +39,32 @@
     "multiplierGlobal": 2.04,
     "stake": 5.0,
     "potentialReturn": 10.20,
-    "status": "PENDING",
+    "actualReturn": 10.20,
+    "status": "HIT",
     "selections": [
       {
         "match": "Bayern de Munique x Hertha BSC (16:45 BRT)",
         "competition": "DFB-Pokal (Oitavas)",
         "market": "Bayern Vence & Mais de 1.5 Gols",
         "odd": 1.22,
-        "status": "PENDING"
+        "status": "HIT",
+        "score": "6x1"
       },
       {
         "match": "Holstein Kiel x 1. FC Köln (14:00 BRT)",
         "competition": "DFB-Pokal (Oitavas)",
         "market": "Total Mais de 1.5 Gols no Jogo",
         "odd": 1.24,
-        "status": "PENDING"
+        "status": "HIT",
+        "score": "5x2"
       },
       {
         "match": "CD Extremadura x Real Betis (17:00 BRT)",
         "competition": "Copa del Rey (2ª Fase)",
         "market": "Real Betis Vence & Mais de 1.5 Gols",
         "odd": 1.35,
-        "status": "PENDING"
+        "status": "HIT",
+        "score": "1x3"
       }
     ]
   },
@@ -51,23 +75,29 @@
       "stake": 15.0,
       "multiplier": 1.87,
       "potentialReturn": 28.05,
-      "status": "PENDING",
+      "actualReturnStop1": 23.40,
+      "actualReturnStop2": 0.0,
+      "status": "STOP_1_HIT_STOP_2_MISS",
       "stopPoints": [
         {
           "stop": "Stop Point 1 (Dupla Âncora de Mando @1.56)",
           "subtotalOdd": 1.56,
           "potentialReturn": 23.40,
+          "actualReturn": 23.40,
+          "status": "HIT",
           "legs": [
-            "VfB Stuttgart x Dynamo Dresden (14:00 BRT - DFB-Pokal): Stuttgart Vence (W1 @1.22)",
-            "Inter de Milão x Genoa (17:00 BRT - Coppa Italia): Inter de Milão Vence (W1 @1.28)"
+            "VfB Stuttgart 2x1 Dynamo Dresden: Stuttgart Vence (W1 @1.22) ➔ HIT",
+            "Inter de Milão 1x0 Genoa: Inter de Milão Vence (W1 @1.28) ➔ HIT"
           ]
         },
         {
           "stop": "Stop Point 2 — SAÍDA RECOMENDADA COM DNB (@1.87)",
           "subtotalOdd": 1.87,
           "potentialReturn": 28.05,
+          "actualReturn": 0.0,
+          "status": "MISS",
           "legs": [
-            "Stop Point 1 + Borussia Mönchengladbach x Darmstadt (16:45 BRT - DFB-Pokal): Gladbach Empate Anula Aposta (DNB / Handicap 1 (0) @1.20)"
+            "Stop Point 1 ✅ + Borussia Mönchengladbach 1x2 Darmstadt: Gladbach DNB (@1.20) ➔ MISS"
           ]
         }
       ]
@@ -78,11 +108,12 @@
       "stake": 3.0,
       "multiplier": 4.76,
       "potentialReturn": 14.28,
-      "status": "PENDING",
+      "actualReturn": 0.0,
+      "status": "MISS",
       "legs": [
-        "Bayern de Munique x Hertha BSC (16:45 BRT): Total Mais de 3.5 Gols no Jogo (@1.75)",
-        "Holstein Kiel x 1. FC Köln (14:00 BRT): Total Mais de 2.5 Gols no Jogo (@1.68)",
-        "Inter de Milão x Genoa (17:00 BRT): Total Mais de 2.5 Gols no Jogo (@1.62)"
+        "Bayern de Munique 6x1 Hertha BSC: Total Mais de 3.5 Gols (@1.75) ➔ HIT",
+        "Holstein Kiel 5x2 1. FC Köln: Total Mais de 2.5 Gols (@1.68) ➔ HIT",
+        "Inter de Milão 1x0 Genoa: Total Mais de 2.5 Gols (@1.62) ➔ MISS"
       ]
     },
     {
@@ -90,18 +121,18 @@
       "type": "IMPROVAVEL",
       "stake": 2.0,
       "multiplier": 23.60,
-      "potentialReturn": 47.20,
-      "status": "PENDING",
-      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8' (premiou nas 2 últimas rodadas!).",
+      "actualReturn": 0.79,
+      "status": "PARTIAL_WIN_SYSTEM",
+      "notes": "6 de 8 ACERTOS CRAVADOS (odd da linha vencedora @11.03; retorno proporcional de 1/28 da stake de R$ 2,00 = R$ 0,79). 3ª rodada seguida premiando no Sistema 6/8!",
       "legs": [
-        "VfB Stuttgart x Dynamo Dresden: Stuttgart Vence & Mais de 1.5 Gols (@1.38)",
-        "Holstein Kiel x 1. FC Köln: Total Mais de 2.5 Gols (@1.68)",
-        "Bayern de Munique x Hertha BSC: Bayern Total Individual Mais de 2.5 Gols (@1.45)",
-        "Borussia Mönchengladbach x Darmstadt: Gladbach Vence (W1 @1.45)",
-        "Inter de Milão x Genoa: Inter Vence & Mais de 1.5 Gols (@1.48)",
-        "Coventry City x Ipswich Town: Total Mais de 1.5 Gols (@1.34)",
-        "CD Extremadura x Real Betis: Real Betis Handicap (-1.5) (@1.58)",
-        "CD Numancia x Athletic Bilbao: Athletic Bilbao Vence & Mais de 1.5 Gols (@1.55)"
+        "VfB Stuttgart 2x1 Dynamo Dresden: Stuttgart Vence & Mais de 1.5 Gols (@1.38) ➔ HIT",
+        "Holstein Kiel 5x2 1. FC Köln: Total Mais de 2.5 Gols (@1.68) ➔ HIT",
+        "Bayern de Munique 6x1 Hertha BSC: Bayern Over 2.5 Individual (@1.45) ➔ HIT",
+        "Borussia Mönchengladbach 1x2 Darmstadt: Gladbach Vence (W1 @1.45) ➔ MISS",
+        "Inter de Milão 1x0 Genoa: Inter Vence & Mais de 1.5 Gols (@1.48) ➔ MISS",
+        "Coventry City 2x0 Ipswich Town: Total Mais de 1.5 Gols (@1.34) ➔ HIT",
+        "CD Extremadura 1x3 Real Betis: Real Betis Handicap (-1.5) (@1.58) ➔ HIT",
+        "CD Numancia 0x2 Athletic Bilbao: Athletic Bilbao Vence & Mais de 1.5 Gols (@1.55) ➔ HIT"
       ]
     }
   ],
@@ -112,10 +143,11 @@
     "stake": 19.60,
     "multiplier": 1.34,
     "potentialReturn": 26.26,
-    "status": "PENDING",
-    "notes": "Isolamento total V7.6: único jogo de Liga Nacional (Premier League, sem rotação de copa). Confronto direto (15º vs 17º) com defesas permeáveis. Faltam 3 greens para o Cofre do Dia 5 (Risco Zero).",
+    "actualReturn": 26.26,
+    "status": "HIT",
+    "notes": "100% GREEN CRAVADO! Coventry 2x0 Ipswich (doblete de Thomas-Asante aos 42' e 88'). Isolamento V7.6 em liga nacional brilhou novamente. Avança para o Dia 4 com R$ 26,26!",
     "legs": [
-      "Coventry City x Ipswich Town (17:00 BRT - Premier League): Total Mais de 1.5 Gols no Jogo (@1.34)"
+      "Coventry City 2x0 Ipswich Town (Premier League): Total Mais de 1.5 Gols (@1.34) ➔ HIT"
     ]
   }
 }

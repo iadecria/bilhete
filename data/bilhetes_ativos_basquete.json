@@ -3,8 +3,25 @@
   "sport": "Basquete (NBA - Regular Season)",
   "snapshotId": "FAS_BASKETBALL_2026-12-01_V2_1_ASIAN_ENGINE",
   "mode": "PRODUCTION_ASIAN_ELASTIC_V2_1",
-  "status": "ACTIVE",
-  "notes": "GRADE OFICIAL NBA 01/12/2026 (FAS V2.1): 8 jogos da temporada regular. Aplicada melhoria V2.1: Supremo sem spread negativo apertado (apenas ML de favoritos sólidos em casa), teto de stake calibrado (SAFE R$ 15 > Supremo R$ 5 > Ataque R$ 3 > Bingo R$ 2) e Soros Dia 2 (R$ 13,70) 100% isolado no maior favorito da noite (Knicks ML).",
+  "status": "PARTIAL_AUDIT",
+  "notes": "CONFERE PARCIAL NBA 01/12/2026 (00:37 BRT): Turno Leste encerrado (4 jogos) e Turno Oeste em andamento (4 jogos). SUPREMO NBA V2.1 segue VIVO (76ers 103x97 ✅, aguardando Suns ML). Soros NBA Dia 2 caiu na zebraça dos Bulls 123x117 Knicks.",
+  "auditSummary": {
+    "roundResult": "PARCIAL (4/8 JOGOS): SUPREMO VIVO (1/2) | SOROS DIA 2 MISS (BULLS 123x117 KNICKS)",
+    "sorosDay2Status": "MISS (Chicago Bulls 123 x 117 New York Knicks -> Reset Dia 1 R$ 10,00)",
+    "supremoStatus": "PENDING_1_OF_2 (76ers 103x97 ✅ | Aguardando Clippers @ Suns)",
+    "safeStatus": "MISS (Stop 1: Pacers 124x107 Cavs ❌ e Heat 105x100 Hawks = 205 pts ❌)",
+    "attackStatus": "MISS (Pacers x Cavs 231 pts ❌ e Knicks perdeu ❌)"
+  },
+  "placaresOficiais": [
+    "Indiana Pacers 124 × 107 Cleveland Cavaliers (Cavs +2.5 ❌, Cavs ML ❌, 231 pts ❌)",
+    "Philadelphia 76ers 103 × 97 Memphis Grizzlies (76ers ML ✅)",
+    "Miami Heat 105 × 100 Atlanta Hawks (Heat ML ✅, Over 225.5 ❌ — 205 pts)",
+    "Chicago Bulls 123 × 117 New York Knicks (Zebra: Knicks -300 perdeu ❌)",
+    "Toronto Raptors @ Houston Rockets (EM ANDAMENTO / PENDENTE)",
+    "LA Clippers @ Phoenix Suns (EM ANDAMENTO / PENDENTE)",
+    "Utah Jazz @ Golden State Warriors (EM ANDAMENTO / PENDENTE)",
+    "Minnesota Timberwolves @ Portland Trail Blazers (A INICIAR / PENDENTE)"
+  ],
   "supremoTicket": {
     "name": "⭐ BILHETE SUPREMO BASQUETE V2.1 (Dupla ML Pura / Zero Spread Negativo)",
     "type": "DUPLA_SUPREMA_NBA",
@@ -19,7 +36,8 @@
         "competition": "NBA Regular Season",
         "market": "Philadelphia 76ers Vence (Moneyline)",
         "odd": 1.49,
-        "status": "PENDING"
+        "status": "HIT",
+        "score": "103x97"
       },
       {
         "match": "LA Clippers @ Phoenix Suns (23:00 BRT)",
@@ -36,16 +54,17 @@
     "multiplier": 2.97,
     "stake": 15.0,
     "potentialReturn": 44.55,
-    "status": "PENDING",
+    "actualReturn": 0.0,
+    "status": "MISS",
     "stopPoints": [
       {
         "stop": "Stop Point 1 (Turno Costa Leste 21:00/21:30 BRT)",
         "subtotalOdd": 1.69,
         "potentialReturn": 25.35,
-        "status": "PENDING",
+        "status": "MISS",
         "legs": [
-          "Indiana Pacers @ Cleveland Cavaliers (21:00 BRT): Cavaliers +2.5 Spread Elástico (@1.32)",
-          "Atlanta Hawks @ Miami Heat (21:30 BRT): Mais de 225.5 Pontos Alternativo (@1.28)"
+          "Indiana Pacers 124x107 Cleveland Cavaliers: Cavaliers +2.5 (@1.32) ➔ MISS",
+          "Atlanta Hawks 100x105 Miami Heat: Mais de 225.5 Pontos (@1.28) ➔ MISS (205 pts)"
         ]
       },
       {
@@ -66,10 +85,11 @@
     "stake": 13.70,
     "multiplier": 1.33,
     "potentialReturn": 18.22,
-    "status": "PENDING",
-    "notes": "Isolamento total V2.1: Knicks (-300 / spread -7.5) é o maior favorito da rodada de terça-feira em Chicago.",
+    "actualReturn": 0.0,
+    "status": "MISS",
+    "notes": "Zebra pesada em Chicago: Bulls 123 x 117 Knicks (-300). Reinicia no Dia 1 com R$ 10,00.",
     "legs": [
-      "New York Knicks @ Chicago Bulls (22:00 BRT): New York Knicks Vence (Moneyline @1.33)"
+      "New York Knicks 117x123 Chicago Bulls: New York Knicks Vence (ML @1.33) ➔ MISS"
     ]
   },
   "experimentalTickets": [
@@ -79,11 +99,12 @@
       "multiplier": 4.91,
       "stake": 3.0,
       "potentialReturn": 14.73,
-      "status": "PENDING",
+      "actualReturn": 0.0,
+      "status": "MISS",
       "legs": [
-        "Indiana Pacers @ Cleveland Cavaliers (21:00 BRT): Mais de 234.5 Pontos Totais (@1.72)",
-        "New York Knicks @ Chicago Bulls (22:00 BRT): Knicks -5.5 Spread (@1.70)",
-        "LA Clippers @ Phoenix Suns (23:00 BRT): Suns -3.5 Spread (@1.68)"
+        "Indiana Pacers 124x107 Cleveland Cavaliers: Mais de 234.5 Pontos (@1.72) ➔ MISS (231 pts)",
+        "New York Knicks 117x123 Chicago Bulls: Knicks -5.5 Spread (@1.70) ➔ MISS",
+        "LA Clippers @ Phoenix Suns: Suns -3.5 Spread (@1.68) ➔ PENDING"
       ]
     }
   ],
@@ -94,16 +115,16 @@
     "stake": 2.0,
     "potentialReturn": 58.44,
     "status": "PENDING",
-    "notes": "Recomendação Melbet: jogar como Sistema 6/8 ou 7/8 para aproveitar nossa taxa de 77.8% em ML.",
+    "notes": "Parcial Turno Leste: 2/4 acertos (76ers ✅, Heat ✅; Cavs ❌, Knicks ❌). Aguardando 4 jogos do Oeste.",
     "selections": [
-      { "match": "Pacers @ Cavaliers (21:00 BRT)", "market": "Cavaliers ML", "odd": 1.65, "status": "PENDING" },
-      { "match": "Grizzlies @ 76ers (21:00 BRT)", "market": "76ers ML", "odd": 1.49, "status": "PENDING" },
-      { "match": "Hawks @ Heat (21:30 BRT)", "market": "Heat ML", "odd": 1.69, "status": "PENDING" },
-      { "match": "Knicks @ Bulls (22:00 BRT)", "market": "Knicks ML", "odd": 1.33, "status": "PENDING" },
-      { "match": "Raptors @ Rockets (22:30 BRT)", "market": "Rockets ML", "odd": 1.38, "status": "PENDING" },
-      { "match": "Clippers @ Suns (23:00 BRT)", "market": "Suns ML", "odd": 1.48, "status": "PENDING" },
-      { "match": "Jazz @ Warriors (00:00 BRT)", "market": "Warriors ML", "odd": 1.64, "status": "PENDING" },
-      { "match": "Timberwolves @ Blazers (01:00 BRT)", "market": "Blazers ML", "odd": 1.58, "status": "PENDING" }
+      { "match": "Pacers @ Cavaliers", "market": "Cavaliers ML", "odd": 1.65, "status": "MISS", "score": "107x124" },
+      { "match": "Grizzlies @ 76ers", "market": "76ers ML", "odd": 1.49, "status": "HIT", "score": "103x97" },
+      { "match": "Hawks @ Heat", "market": "Heat ML", "odd": 1.69, "status": "HIT", "score": "105x100" },
+      { "match": "Knicks @ Bulls", "market": "Knicks ML", "odd": 1.33, "status": "MISS", "score": "117x123" },
+      { "match": "Raptors @ Rockets", "market": "Rockets ML", "odd": 1.38, "status": "PENDING" },
+      { "match": "Clippers @ Suns", "market": "Suns ML", "odd": 1.48, "status": "PENDING" },
+      { "match": "Jazz @ Warriors", "market": "Warriors ML", "odd": 1.64, "status": "PENDING" },
+      { "match": "Timberwolves @ Blazers", "market": "Blazers ML", "odd": 1.58, "status": "PENDING" }
     ]
   }
 }
