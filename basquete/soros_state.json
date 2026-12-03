@@ -2,8 +2,8 @@
   "project": "FAS BASKETBALL - DESAFIO SOROS 30 DIAS",
   "startDate": "2026-11-20",
   "initialStake": 10.0,
-  "currentStake": 10.0,
-  "currentDay": 1,
+  "currentStake": 13.40,
+  "currentDay": 2,
   "targetDays": 30,
   "status": "ACTIVE",
   "vaultProfit": 0.0,
@@ -35,6 +35,17 @@
       "status": "MISS",
       "missAudit": "BAD_SELECTION / MISSING_CONTEXT",
       "missReason": "Violação de regra (visitante seco na NBA) + blindspot de desfalques (Knicks sem Josh Hart, Clarkson e Drummond; Bulls com retorno de Josh Giddey). Placar: Bulls 123x117 Knicks. Reinicia no Dia 1 (R$ 10,00) com Gate V2.2 ativo."
+    },
+    {
+      "day": 1,
+      "date": "2026-12-02",
+      "stakeIn": 10.0,
+      "selection": "Charlotte Hornets @ Boston Celtics (Boston Celtics -4.5 Spread Curto de Segurança @1.34 [Gates V2.2])",
+      "odd": 1.34,
+      "potentialReturn": 13.40,
+      "actualReturn": 13.40,
+      "status": "HIT",
+      "notes": "100% GREEN no Dia 1! Boston Celtics 105x99 Charlotte Hornets (Celtics -4.5 ✅ venceu por 6 pts). Estreia impecável dos Portões V2.2! Avança para o Dia 2 com R$ 13,40!"
     }
   ]
 }

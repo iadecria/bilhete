@@ -2,11 +2,11 @@
   "project": "FAS 3 - DESAFIO SOROS 30 DIAS",
   "startDate": "2026-09-25",
   "initialStake": 10.0,
-  "currentStake": 35.71,
+  "currentStake": 25.71,
   "currentDay": 5,
   "targetDays": 30,
   "status": "ACTIVE",
-  "vaultProfit": 10.0,
+  "vaultProfit": 20.0,
   "vaultRules": {
     "day5Lock": 10.0,
     "day7Lock": 20.0,
