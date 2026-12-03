@@ -1,9 +1,30 @@
 {
   "date": "2026-12-02",
   "snapshotId": "FAS_FOOTBALL_2026-12-02_V1_PL_BRASILEIRAO_R38_V7_7",
-  "status": "ACTIVE",
+  "status": "PARTIAL_AUDIT",
   "mode": "PRODUCTION_V7_7_LEAGUE_PURE_ANTI_CORRELATION",
-  "notes": "GRADE OFICIAL 02/12/2026 (FAS V7.7): Super Quarta de Ligas Puras — Premier League + 38ª e Última Rodada do Brasileirão Série A! Zero jogo de Copa nos bilhetes principais (Escudo Anti-Rotação V7.7). Vetados Arsenal ML (sem Arteta/Saka/Zubimendi vs Brentford) e Man City ML (5 jogos sem vencer). Soros Dia 4 (R$ 26,26) isolado em Anfield buscando vaga no Cofre Risco Zero do Dia 5!",
+  "notes": "CONFERE PARCIAL 02/12/2026 (22:13 BRT — Premier League 100% encerrada; Brasileirão 38ª Rodada em andamento): DESAFIO SOROS DIA 4 100% GREEN (Liverpool 2x1 Sunderland -> R$ 35,71 — 4/4 no Ciclo 6, liberando o Cofre Risco Zero do Dia 5!). SAFE Stop 1 e Stop 2 VIVAS a 1 jogo do Green (City ✅ + Chelsea ✅, falta Flamengo). SUPREMO VIVO a 1 jogo do Green (Brentford 1x1 ✅ + Newcastle 2x1 ✅, falta Palmeiras).",
+  "auditSummary": {
+    "roundResult": "PARCIAL: SOROS DIA 4 GREEN (R$ 35,71 — 4/4!) | SAFE & SUPREMO A 1 JOGO DO GREEN (BRASILEIRÃO EM ANDAMENTO)",
+    "sorosDay4Status": "GREEN_CRAVADO_1_DE_1 (@1.36 -> R$ 35,71 | LIBERA COFRE DIA 5)",
+    "sorosNextDay": 5,
+    "sorosNextStake": 35.71,
+    "supremoStatus": "PENDING_2_OF_3 (Brentford 1x1 ✅, Newcastle 2x1 ✅ | Falta Palmeiras x Coritiba)",
+    "safeStatus": "PENDING_2_OF_3 (City 2x0 ✅, Chelsea 2x1 ✅ | Falta Flamengo x Chapecoense)",
+    "attackStatus": "MISS (City 2x0 ❌, Brentford 1x1 ❌; Leverkusen 4x5 Leipzig PR)",
+    "improvavelStatus": "PENDING_3_OF_5_EURO (Liverpool ✅, Chelsea ✅, Newcastle ✅; City ❌, Brentford ❌ | Faltam 3 do BR)"
+  },
+  "placaresOficiais": [
+    "Liverpool 2 × 1 Sunderland (Liverpool W1 ✅, Liverpool & +1.5 ✅)",
+    "Manchester City 2 × 0 Leeds United (Over 1.5 ✅; Over 2.5 ❌)",
+    "Chelsea 2 × 1 Crystal Palace (Chelsea DNB ✅, Chelsea W1 ✅)",
+    "Brentford 1 × 1 Arsenal (Over 1.5 ✅ — veto Arsenal ML salvou!; Over 2.5 ❌)",
+    "Newcastle United 2 × 1 Manchester United (Over 1.5 ✅, Over 2.5 ✅)",
+    "Bayer Leverkusen 4 × 5 RB Leipzig (após prorrogação — DFB-Pokal)",
+    "Flamengo × Chapecoense (EM ANDAMENTO — Brasileirão 38ª Rodada 21:30 BRT)",
+    "Palmeiras × Coritiba (EM ANDAMENTO — Brasileirão 38ª Rodada 21:30 BRT)",
+    "Bahia × Atlético-MG (EM ANDAMENTO — Brasileirão 38ª Rodada 21:30 BRT)"
+  ],
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
@@ -26,14 +47,16 @@
         "competition": "Premier League",
         "market": "Total Mais de 1.5 Gols no Jogo",
         "odd": 1.25,
-        "status": "PENDING"
+        "status": "HIT",
+        "score": "1x1"
       },
       {
         "match": "Newcastle x Manchester United (17:15 BRT)",
         "competition": "Premier League",
         "market": "Total Mais de 1.5 Gols no Jogo",
         "odd": 1.22,
-        "status": "PENDING"
+        "status": "HIT",
+        "score": "2x1"
       },
       {
         "match": "Palmeiras x Coritiba (21:30 BRT)",
@@ -57,17 +80,19 @@
           "stop": "Stop Point 1 (Dupla Âncora Liga Pura @1.54)",
           "subtotalOdd": 1.54,
           "potentialReturn": 23.10,
+          "status": "PENDING",
           "legs": [
-            "Manchester City x Leeds United (16:30 BRT - Premier League): Total Mais de 1.5 Gols (@1.20)",
-            "Flamengo x Chapecoense (21:30 BRT - Brasileirão 38ª Rodada): Flamengo Vence & Mais de 1.5 Gols (@1.28)"
+            "Manchester City 2x0 Leeds United: Total Mais de 1.5 Gols (@1.20) ➔ HIT",
+            "Flamengo x Chapecoense (21:30 BRT): Flamengo Vence & Mais de 1.5 Gols (@1.28) ➔ PENDING"
           ]
         },
         {
           "stop": "Stop Point 2 — EXPANSÃO COM DNB (@1.92)",
           "subtotalOdd": 1.92,
           "potentialReturn": 28.80,
+          "status": "PENDING",
           "legs": [
-            "Stop Point 1 + Chelsea x Crystal Palace (16:30 BRT - Premier League): Chelsea Empate Anula Aposta (DNB / Handicap 1 (0) @1.25)"
+            "Stop Point 1 + Chelsea 2x1 Crystal Palace: Chelsea DNB (@1.25) ➔ HIT"
           ]
         }
       ]
@@ -78,11 +103,12 @@
       "stake": 3.0,
       "multiplier": 4.40,
       "potentialReturn": 13.20,
-      "status": "PENDING",
+      "actualReturn": 0.0,
+      "status": "MISS",
       "legs": [
-        "Manchester City x Leeds United (16:30 BRT - Premier League): Total Mais de 2.5 Gols (@1.58)",
-        "Brentford x Arsenal (17:15 BRT - Premier League): Total Mais de 2.5 Gols (@1.72)",
-        "Bayer Leverkusen x RB Leipzig (16:45 BRT - DFB-Pokal): Total Mais de 2.5 Gols (@1.62)"
+        "Manchester City 2x0 Leeds United: Total Mais de 2.5 Gols (@1.58) ➔ MISS",
+        "Brentford 1x1 Arsenal: Total Mais de 2.5 Gols (@1.72) ➔ MISS",
+        "Bayer Leverkusen 4x5 RB Leipzig (PR): Total Mais de 2.5 Gols (@1.62)"
       ]
     },
     {
@@ -92,16 +118,16 @@
       "multiplier": 31.60,
       "potentialReturn": 63.20,
       "status": "PENDING",
-      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8'. Buscando a 4ª premiação consecutiva!",
+      "notes": "Parcial Europa: 3/5 (Liverpool ✅, Chelsea ✅, Newcastle ✅; City ❌, Brentford ❌). Precisa de 3/3 no Brasileirão para bater 6/8!",
       "legs": [
-        "Liverpool x Sunderland (Premier League): Liverpool Vence & Mais de 1.5 Gols (@1.52)",
-        "Manchester City x Leeds United (Premier League): Total Mais de 2.5 Gols (@1.58)",
-        "Chelsea x Crystal Palace (Premier League): Chelsea Vence (W1 @1.64)",
-        "Brentford x Arsenal (Premier League): Total Mais de 2.5 Gols (@1.72)",
-        "Newcastle x Manchester United (Premier League): Total Mais de 2.5 Gols (@1.65)",
-        "Flamengo x Chapecoense (Brasileirão): Flamengo Handicap (-1.5) (@1.55)",
-        "Palmeiras x Coritiba (Brasileirão): Palmeiras Vence (W1 @1.36)",
-        "Bahia x Atlético-MG (Brasileirão): Bahia ou Empate (1X @1.28)"
+        "Liverpool 2x1 Sunderland: Liverpool Vence & Mais de 1.5 Gols (@1.52) ➔ HIT",
+        "Manchester City 2x0 Leeds United: Total Mais de 2.5 Gols (@1.58) ➔ MISS",
+        "Chelsea 2x1 Crystal Palace: Chelsea Vence (W1 @1.64) ➔ HIT",
+        "Brentford 1x1 Arsenal: Total Mais de 2.5 Gols (@1.72) ➔ MISS",
+        "Newcastle 2x1 Manchester United: Total Mais de 2.5 Gols (@1.65) ➔ HIT",
+        "Flamengo x Chapecoense: Flamengo Handicap (-1.5) (@1.55) ➔ PENDING",
+        "Palmeiras x Coritiba: Palmeiras Vence (W1 @1.36) ➔ PENDING",
+        "Bahia x Atlético-MG: Bahia ou Empate (1X @1.28) ➔ PENDING"
       ]
     }
   ],
@@ -112,10 +138,11 @@
     "stake": 26.26,
     "multiplier": 1.36,
     "potentialReturn": 35.71,
-    "status": "PENDING",
-    "notes": "Isolamento total V7.7 em Liga Pura (Premier League). Liverpool em Anfield vs Sunderland (18º / Z-3) sem Meunier (suspenso), Brobbey e Enzo Le Fée. Se bater, avança para o Dia 5 (Cofre R$ 10,00 / Risco Zero Absoluto)!",
+    "actualReturn": 35.71,
+    "status": "HIT",
+    "notes": "100% GREEN CRAVADO EM ANFIELD! Liverpool 2x1 Sunderland (W1 ✅). 4/4 consecutivos no Ciclo 6 — banca chega a R$ 35,71 e libera o Cofre de R$ 10,00 (Risco Zero) no Dia 5!",
     "legs": [
-      "Liverpool x Sunderland (16:30 BRT - Premier League): Liverpool Vence (W1 @1.36)"
+      "Liverpool 2x1 Sunderland (Premier League): Liverpool Vence (W1 @1.36) ➔ HIT"
     ]
   }
 }
