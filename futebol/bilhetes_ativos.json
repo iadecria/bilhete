@@ -1,108 +1,76 @@
 {
-  "date": "2026-12-05",
-  "snapshotId": "FAS_FOOTBALL_2026-12-05_V1_EURO_SATURDAY_V7_7",
+  "date": "2026-12-03",
+  "snapshotId": "FAS_FOOTBALL_2026-12-03_V1_SHORT_SLATE_PL_CUPS_V7_7",
   "status": "ACTIVE",
-  "mode": "PRODUCTION_V7_7_LEAGUE_PURE_ANTI_CORRELATION",
-  "notes": "GRADE OFICIAL SÁBADO 05/12/2026 (FAS V7.7): Super Sábado Europeu 100% Ligas Puras (Premier League, Bundesliga, La Liga). Zero sobreposição entre Soros, Supremo e SAFE. MARCO HISTÓRICO NO SOROS: DIA 5 DE 30 EM RISCO ZERO ABSOLUTO (R$ 10,00 da stake inicial já sacados e travados no Cofre; R$ 25,71 em jogo 100% com lucro da casa!).",
+  "mode": "PRODUCTION_V7_7_SHORT_SLATE_PROTOCOL",
+  "notes": "GRADE COMPACTA QUINTA-FEIRA 03/12/2026 (SHORT SLATE PROTOCOL V7.7): Quinta-feira enxuta (Tottenham x Fulham na PL + Al Hilal na Saudi Pro League + Coppa Italia + Copa del Rey). Super Ataque e Sistema 6/8 AUTOMATICAMENTE SUSPENSOS para preservação de banca. Zero sobreposição entre Soros, SAFE e Supremo. SOROS DIA 5 EM RISCO ZERO ABSOLUTO (R$ 10,00 já travados no Cofre; R$ 25,71 100% lucro da casa).",
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
-    "attackStake": 3.0,
-    "improvavelStake": 2.0,
-    "totalRegularGrade": 25.0,
+    "attackStake": 0.0,
+    "improvavelStake": 0.0,
+    "totalRegularGrade": 20.0,
     "sorosIsolatedStake": 25.71,
     "sorosVaultLocked": 10.0
   },
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO V7.7 — TRIPLA DE GOLS & IMPOSIÇÃO (BUSCANDO 3º GREEN SEGUIDO!)",
+    "name": "⭐ BILHETE SUPREMO COMPACTO V7.7 — BUSCANDO 3º GREEN SEGUIDO!",
     "type": "FILE_DO_DIA",
     "sport": "Futebol",
-    "multiplierGlobal": 2.02,
+    "multiplierGlobal": 2.13,
     "stake": 5.0,
-    "potentialReturn": 10.10,
+    "potentialReturn": 10.65,
     "status": "PENDING",
     "selections": [
       {
-        "match": "FC Schalke 04 x Borussia Dortmund (11:30 BRT)",
-        "competition": "Bundesliga (Revierderby)",
+        "match": "Juventus x Sassuolo (17:00 BRT)",
+        "competition": "Coppa Italia (Oitavas)",
         "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.22,
+        "odd": 1.26,
         "status": "PENDING"
       },
       {
-        "match": "Eintracht Frankfurt x Werder Bremen (14:30 BRT)",
-        "competition": "Bundesliga",
-        "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.22,
+        "match": "Amorebieta x Osasuna (17:00 BRT)",
+        "competition": "Copa del Rey",
+        "market": "Osasuna Vence (W2)",
+        "odd": 1.32,
         "status": "PENDING"
       },
       {
-        "match": "Manchester United x Coventry City (12:00 BRT)",
-        "competition": "Premier League",
-        "market": "Man United ou Empate (1X) & Mais de 1.5 Gols",
-        "odd": 1.36,
+        "match": "Real Ávila x Getafe (15:00 BRT)",
+        "competition": "Copa del Rey",
+        "market": "Getafe Vence (W2)",
+        "odd": 1.28,
         "status": "PENDING"
       }
     ]
   },
   "structuredTickets": [
     {
-      "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.7 (Stop Points com DNB / Zero Sobreposição)",
+      "name": "🛡️ MÚLTIPLA 1 — SAFE COMPACTA V7.7 (Stop Points / Zero Sobreposição)",
       "type": "SAFE",
       "stake": 15.0,
-      "multiplier": 1.98,
-      "potentialReturn": 29.70,
+      "multiplier": 1.85,
+      "potentialReturn": 27.75,
       "status": "PENDING",
       "stopPoints": [
         {
-          "stop": "Stop Point 1 (Dupla Âncora Liga Pura @1.52)",
-          "subtotalOdd": 1.52,
-          "potentialReturn": 22.80,
+          "stop": "Stop Point 1 — SAÍDA OFICIAL EM DIA DE COPA (@1.54)",
+          "subtotalOdd": 1.54,
+          "potentialReturn": 23.10,
           "legs": [
-            "FC Barcelona x Celta de Vigo (17:00 BRT - La Liga): Barcelona Vence & Mais de 1.5 Gols (@1.22)",
-            "Chelsea x Liverpool (09:30 BRT - Premier League): Total Mais de 1.5 Gols (@1.25)"
+            "Tottenham x Fulham (17:00 BRT - Premier League): Tottenham ou Empate (1X @1.20)",
+            "Real Jaén x Valencia (17:00 BRT - Copa del Rey): Valencia Vence (W2 @1.28)"
           ]
         },
         {
-          "stop": "Stop Point 2 — SAÍDA RECOMENDADA COM DNB (@1.98)",
-          "subtotalOdd": 1.98,
-          "potentialReturn": 29.70,
+          "stop": "Stop Point 2 — EXPANSÃO COPA DEL REY (@1.85)",
+          "subtotalOdd": 1.85,
+          "potentialReturn": 27.75,
           "legs": [
-            "Stop Point 1 + RB Leipzig x FSV Mainz 05 (11:30 BRT - Bundesliga): RB Leipzig Empate Anula Aposta (DNB / Handicap 1 (0) @1.30)"
+            "Stop Point 1 + Atlético Paso x Sevilla (15:00 BRT - Copa del Rey): Sevilla Vence (W2 @1.20)"
           ]
         }
-      ]
-    },
-    {
-      "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.7 (Gols & Trocação)",
-      "type": "ATTACK",
-      "stake": 3.0,
-      "multiplier": 4.48,
-      "potentialReturn": 13.44,
-      "status": "PENDING",
-      "legs": [
-        "FC Barcelona x Celta de Vigo (17:00 BRT - La Liga): Total Mais de 3.5 Gols (@1.72)",
-        "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Total Mais de 2.5 Gols (@1.55)",
-        "Chelsea x Liverpool (09:30 BRT - Premier League): Total Mais de 2.5 Gols (@1.68)"
-      ]
-    },
-    {
-      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.7 (Sistema 6/8 na Melbet)",
-      "type": "IMPROVAVEL",
-      "stake": 2.0,
-      "multiplier": 32.10,
-      "potentialReturn": 64.20,
-      "status": "PENDING",
-      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8'. 100% Ligas Puras de Sábado.",
-      "legs": [
-        "FC Barcelona x Celta de Vigo (La Liga): Barcelona Handicap (-1.5) (@1.42)",
-        "Bayer Leverkusen x Gladbach (Bundesliga): Leverkusen Vence & Mais de 1.5 Gols (@1.45)",
-        "RB Leipzig x FSV Mainz 05 (Bundesliga): RB Leipzig Vence (W1 @1.57)",
-        "Chelsea x Liverpool (Premier League): Total Mais de 2.5 Gols (@1.68)",
-        "Manchester United x Coventry City (Premier League): Man United Vence (W1 @1.38)",
-        "FC Schalke 04 x Borussia Dortmund (Bundesliga): Total Mais de 2.5 Gols (@1.62)",
-        "Eintracht Frankfurt x Werder Bremen (Bundesliga): Total Mais de 2.5 Gols (@1.60)",
-        "Brentford x Manchester City (Premier League): Total Mais de 2.5 Gols (@1.65)"
       ]
     }
   ],
@@ -112,12 +80,12 @@
     "targetDays": 30,
     "stake": 25.71,
     "vaultLockedToday": 10.0,
-    "multiplier": 1.29,
-    "potentialReturn": 33.17,
+    "multiplier": 1.28,
+    "potentialReturn": 32.91,
     "status": "PENDING",
-    "notes": "RISCO ZERO ABSOLUTO! R$ 10,00 da stake inicial sacados e travados no Cofre (Total no Cofre: R$ 20,00). Entramos no Dia 5 operando 100% com lucro da casa (R$ 25,71) no Leverkusen em casa vs Gladbach em crise (eliminado pelo Darmstadt 1x2 na Pokal).",
+    "notes": "RISCO ZERO ABSOLUTO! R$ 10,00 da stake inicial sacados e travados no Cofre (Total no Cofre: R$ 20,00). Operando 100% com lucro da casa (R$ 25,71) em Liga Pura (Saudi Pro League): Al Hilal de Simone Inzaghi (líder absoluto em casa na Kingdom Arena) vs Al Diriyah.",
     "legs": [
-      "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Bayer Leverkusen Vence (W1 @1.29)"
+      "Al Hilal x Al Diriyah (14:30 BRT - Saudi Pro League): Al Hilal Vence & Mais de 1.5 Gols (@1.28)"
     ]
   }
 }

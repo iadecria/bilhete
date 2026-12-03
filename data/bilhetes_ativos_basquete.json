@@ -1,30 +1,37 @@
 {
-  "date": "2026-12-05",
-  "sport": "Basquete (NBA - Emirates NBA Cup Quarterfinals)",
-  "snapshotId": "FAS_BASKETBALL_2026-12-05_V2_2_SHORT_SLATE_CUP",
+  "date": "2026-12-03",
+  "sport": "Basquete (NBA - Regular Season)",
+  "snapshotId": "FAS_BASKETBALL_2026-12-03_V2_2_SHORT_SLATE_INJURY_GATED",
   "mode": "PRODUCTION_V2_2_SHORT_SLATE_PROTOCOL",
   "status": "ACTIVE",
-  "notes": "GRADE COMPACTA NBA SÁBADO 05/12/2026 (SHORT SLATE PROTOCOL V2.2): Apenas 2 jogos no dia (Quartas de Final da Emirates NBA Cup em jogo único eliminatório). SAFE, Super Ataque e Bingo AUTOMATICAMENTE SUSPENSOS para evitar inflar múltiplos reciclando os mesmos 2 jogos. Soros Dia 2 (R$ 13,40) e Supremo correm 100% isolados, 1 jogo em cada bilhete!",
+  "notes": "GRADE COMPACTA NBA QUINTA-FEIRA 03/12/2026 (SHORT SLATE PROTOCOL V2.2 — APENAS 3 JOGOS): Aplicados os 3 Gates V2.2! Vetado Cleveland Cavaliers (sem Evan Mobley e James Harden Questionable). Soros Dia 2 (R$ 13,40) isolado no Miami Heat (Clean Injury Report em casa vs Wizards desfalcado). SAFE, Ataque e Bingo SUSPENSOS pelo Short Slate Protocol.",
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO NBA CUP V2.2 — MANDO DE QUADRA (ISOLADO NO JOGO 2)",
-    "type": "SINGLE_ELITE_NBA_CUP",
+    "name": "⭐ BILHETE SUPREMO COMPACTO NBA V2.2 (Isolado nos Jogos 2 e 3)",
+    "type": "DUPLA_COMPACTA_NBA",
     "sport": "Basquete",
-    "multiplierGlobal": 1.68,
+    "multiplierGlobal": 1.70,
     "stake": 5.0,
-    "potentialReturn": 8.40,
+    "potentialReturn": 8.50,
     "status": "PENDING",
     "selections": [
       {
-        "match": "Memphis Grizzlies @ Portland Trail Blazers (00:00 BRT)",
-        "competition": "Emirates NBA Cup — Quarterfinal (West)",
+        "match": "Utah Jazz @ Portland Trail Blazers (00:00 BRT)",
+        "competition": "NBA Regular Season",
         "market": "Portland Trail Blazers Vence (Moneyline)",
-        "odd": 1.68,
+        "odd": 1.26,
+        "status": "PENDING"
+      },
+      {
+        "match": "Cleveland Cavaliers @ Chicago Bulls (22:00 BRT)",
+        "competition": "NBA Regular Season",
+        "market": "Chicago Bulls +8.5 Spread Positivo Elástico",
+        "odd": 1.35,
         "status": "PENDING"
       }
     ]
   },
   "safeTicket": {
-    "name": "🛡️ SAFE NBA — SUSPENSA (SHORT SLATE PROTOCOL: APENAS 2 JOGOS NO DIA)",
+    "name": "🛡️ SAFE NBA — SUSPENSA (SHORT SLATE PROTOCOL: APENAS 3 JOGOS NO DIA)",
     "type": "SUSPENDED_SHORT_SLATE",
     "multiplier": 0.0,
     "stake": 0.0,
@@ -32,16 +39,16 @@
     "stopPoints": []
   },
   "sorosTicket": {
-    "name": "🎯 DESAFIO SOROS BASQUETE — DIA 2 DE 30 [ISOLADO NO JOGO 1 — SPREAD POSITIVO ELÁSTICO]",
+    "name": "🎯 DESAFIO SOROS BASQUETE — DIA 2 DE 30 [MANDANTE 100% LIMPO — GATES V2.2]",
     "type": "SOROS_DAY_2",
     "currentDay": 2,
     "stake": 13.40,
     "multiplier": 1.34,
     "potentialReturn": 17.96,
     "status": "PENDING",
-    "notes": "100% conforme Gates V2.2: sem Road ML seco! Celtics (+67 de saldo na Copa) com proteção elástica +5.5 em Detroit.",
+    "notes": "100% conforme Gates V2.2: Miami Heat com Clean Injury Report (Giannis disponível) e descansado em casa (-10.5 oficial reduzido em 7 pts para -3.5) contra Washington Wizards desfalcado (sem Champagnie, Vukcevic e Watkins).",
     "legs": [
-      "Boston Celtics @ Detroit Pistons (21:30 BRT - NBA Cup Quarterfinal): Boston Celtics +5.5 Spread Positivo Elástico (@1.34)"
+      "Washington Wizards @ Miami Heat (21:30 BRT): Miami Heat -3.5 Spread Curto de Segurança (@1.34)"
     ]
   },
   "experimentalTickets": [],
