@@ -3,8 +3,20 @@
   "sport": "Basquete (NBA - Regular Season)",
   "snapshotId": "FAS_BASKETBALL_2026-12-03_V2_2_SHORT_SLATE_INJURY_GATED",
   "mode": "PRODUCTION_V2_2_SHORT_SLATE_PROTOCOL",
-  "status": "ACTIVE",
-  "notes": "GRADE COMPACTA NBA QUINTA-FEIRA 03/12/2026 (SHORT SLATE PROTOCOL V2.2 — APENAS 3 JOGOS): Aplicados os 3 Gates V2.2! Vetado Cleveland Cavaliers (sem Evan Mobley e James Harden Questionable). Soros Dia 2 (R$ 13,40) isolado no Miami Heat (Clean Injury Report em casa vs Wizards desfalcado). SAFE, Ataque e Bingo SUSPENSOS pelo Short Slate Protocol.",
+  "status": "SETTLED",
+  "notes": "CONFERE NBA 03/12/2026 (V2.2): DESAFIO SOROS DIA 2 100% GREEN CIRÚRGICO! Miami Heat 125x121 Wizards bateu o Spread Curto de Segurança -3.5 (@1.34 -> R$ 17,96 — 2/2 nos Portões V2.2!). Supremo Compacto caiu nos Bulls +8.5 (Cavs venceu por 116x104).",
+  "auditSummary": {
+    "roundResult": "SOROS NBA DIA 2 GREEN (R$ 17,96 — 2/2!) | SUPREMO MISS",
+    "sorosDay2Status": "GREEN_CRAVADO_1_DE_1 (Heat 125x121 Wizards -3.5 ✅ -> R$ 17,96)",
+    "sorosNextDay": 3,
+    "sorosNextStake": 17.96,
+    "supremoStatus": "MISS (Cavs 116x104 Bulls -> Bulls +8.5 ❌)"
+  },
+  "placaresOficiais": [
+    "Miami Heat 125 × 121 Washington Wizards (Heat -3.5 ✅ venceu por 4 pts!)",
+    "Cleveland Cavaliers 116 × 104 Chicago Bulls (Bulls +8.5 ❌ perdeu por 12 pts)",
+    "Utah Jazz @ Portland Trail Blazers (Em andamento — sem impacto pois Supremo já liquidado)"
+  ],
   "supremoTicket": {
     "name": "⭐ BILHETE SUPREMO COMPACTO NBA V2.2 (Isolado nos Jogos 2 e 3)",
     "type": "DUPLA_COMPACTA_NBA",
@@ -12,7 +24,8 @@
     "multiplierGlobal": 1.70,
     "stake": 5.0,
     "potentialReturn": 8.50,
-    "status": "PENDING",
+    "actualReturn": 0.0,
+    "status": "MISS",
     "selections": [
       {
         "match": "Utah Jazz @ Portland Trail Blazers (00:00 BRT)",
@@ -26,7 +39,8 @@
         "competition": "NBA Regular Season",
         "market": "Chicago Bulls +8.5 Spread Positivo Elástico",
         "odd": 1.35,
-        "status": "PENDING"
+        "status": "MISS",
+        "score": "104x116"
       }
     ]
   },
@@ -45,10 +59,11 @@
     "stake": 13.40,
     "multiplier": 1.34,
     "potentialReturn": 17.96,
-    "status": "PENDING",
-    "notes": "100% conforme Gates V2.2: Miami Heat com Clean Injury Report (Giannis disponível) e descansado em casa (-10.5 oficial reduzido em 7 pts para -3.5) contra Washington Wizards desfalcado (sem Champagnie, Vukcevic e Watkins).",
+    "actualReturn": 17.96,
+    "status": "HIT",
+    "notes": "100% GREEN CIRÚRGICO! Miami Heat 125x121 Wizards (Heat -3.5 ✅ venceu por 4 pts). Redução de 7 pts da linha oficial -10.5 foi decisiva! Avança para o Dia 3 com R$ 17,96!",
     "legs": [
-      "Washington Wizards @ Miami Heat (21:30 BRT): Miami Heat -3.5 Spread Curto de Segurança (@1.34)"
+      "Washington Wizards 121x125 Miami Heat: Miami Heat -3.5 Spread Curto de Segurança (@1.34) ➔ HIT"
     ]
   },
   "experimentalTickets": [],

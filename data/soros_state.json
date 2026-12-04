@@ -2,8 +2,8 @@
   "project": "FAS 3 - DESAFIO SOROS 30 DIAS",
   "startDate": "2026-09-25",
   "initialStake": 10.0,
-  "currentStake": 25.71,
-  "currentDay": 5,
+  "currentStake": 32.91,
+  "currentDay": 6,
   "targetDays": 30,
   "status": "ACTIVE",
   "vaultProfit": 20.0,
@@ -456,6 +456,18 @@
       "actualReturn": 35.71,
       "status": "HIT",
       "notes": "100% GREEN no Dia 4! Liverpool 2x1 Sunderland em Anfield (W1 ✅). Retorno: R$ 35,71! 4/4 consecutivos no Ciclo 6! META DO DIA 5 ATINGIDA: pronto para sacar R$ 10,00 para o Cofre (Risco Zero Absoluto) e seguir no Dia 5 com R$ 25,71!"
+    },
+    {
+      "day": 5,
+      "date": "2026-12-03",
+      "stakeIn": 25.71,
+      "vaultLocked": 10.0,
+      "selection": "Al Hilal x Al Diriyah (Al Hilal Vence & Mais de 1.5 Gols @1.28 — Saudi Pro League [Risco Zero V7.7])",
+      "odd": 1.28,
+      "potentialReturn": 32.91,
+      "actualReturn": 32.91,
+      "status": "HIT",
+      "notes": "100% GREEN no Dia 5 (RISCO ZERO)! Al Hilal 3x0 Al Diriyah ✅! 5/5 consecutivos no Ciclo 6! R$ 10,00 protegidos no Cofre (total cofre R$ 20,00) + R$ 32,91 avançam para o Dia 6 rumo ao Cofre do Dia 7 (+R$ 20,00)!"
     }
   ]
 }

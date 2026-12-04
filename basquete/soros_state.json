@@ -2,8 +2,8 @@
   "project": "FAS BASKETBALL - DESAFIO SOROS 30 DIAS",
   "startDate": "2026-11-20",
   "initialStake": 10.0,
-  "currentStake": 13.40,
-  "currentDay": 2,
+  "currentStake": 17.96,
+  "currentDay": 3,
   "targetDays": 30,
   "status": "ACTIVE",
   "vaultProfit": 0.0,
@@ -46,6 +46,17 @@
       "actualReturn": 13.40,
       "status": "HIT",
       "notes": "100% GREEN no Dia 1! Boston Celtics 105x99 Charlotte Hornets (Celtics -4.5 ✅ venceu por 6 pts). Estreia impecável dos Portões V2.2! Avança para o Dia 2 com R$ 13,40!"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-03",
+      "stakeIn": 13.40,
+      "selection": "Washington Wizards @ Miami Heat (Miami Heat -3.5 Spread Curto de Segurança @1.34 [Gates V2.2])",
+      "odd": 1.34,
+      "potentialReturn": 17.96,
+      "actualReturn": 17.96,
+      "status": "HIT",
+      "notes": "100% GREEN CIRÚRGICO no Dia 2! Miami Heat 125x121 Washington Wizards (Heat -3.5 ✅ venceu por 4 pts — redução de 7 pts do spread oficial -10.5 salvou o bilhete!). 2/2 nos Portões V2.2 — avança para o Dia 3 com R$ 17,96!"
     }
   ]
 }

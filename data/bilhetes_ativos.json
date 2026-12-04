@@ -1,9 +1,26 @@
 {
   "date": "2026-12-03",
   "snapshotId": "FAS_FOOTBALL_2026-12-03_V1_SHORT_SLATE_PL_CUPS_V7_7",
-  "status": "ACTIVE",
+  "status": "SETTLED",
   "mode": "PRODUCTION_V7_7_SHORT_SLATE_PROTOCOL",
-  "notes": "GRADE COMPACTA QUINTA-FEIRA 03/12/2026 (SHORT SLATE PROTOCOL V7.7): Quinta-feira enxuta (Tottenham x Fulham na PL + Al Hilal na Saudi Pro League + Coppa Italia + Copa del Rey). Super Ataque e Sistema 6/8 AUTOMATICAMENTE SUSPENSOS para preservação de banca. Zero sobreposição entre Soros, SAFE e Supremo. SOROS DIA 5 EM RISCO ZERO ABSOLUTO (R$ 10,00 já travados no Cofre; R$ 25,71 100% lucro da casa).",
+  "notes": "GRADE DE 03/12/2026 AUDITADA (CONFERE V7.7): Quinta-feira de LUCRO TOTAL no Short Slate Protocol! SOROS DIA 5 100% GREEN (Al Hilal 3x0 -> R$ 32,91 em Risco Zero — 5/5 no Ciclo 6!) + SAFE COMPACTA 100% GREEN NO STOP 1 (@1.54 -> R$ 23,10) E STOP 2 (@1.85 -> R$ 27,75)! Lucro líquido na grade regular: +R$ 7,75 (+38,8% ROI) no Stop 2.",
+  "auditSummary": {
+    "roundResult": "SOROS DIA 5 GREEN (R$ 32,91 — 5/5!) + SAFE 100% GREEN STOP 1 & STOP 2 (R$ 27,75) | ROI +38,8%",
+    "sorosDay5Status": "GREEN_CRAVADO_1_DE_1 (@1.28 -> R$ 32,91 | RISCO ZERO)",
+    "sorosNextDay": 6,
+    "sorosNextStake": 32.91,
+    "safeStatus": "GREEN_TOTAL_STOP_1_E_STOP_2 (Tottenham 1x1 1X ✅, Valencia 2x0 ✅, Sevilla 8x1 ✅ -> R$ 27,75)",
+    "supremoStatus": "MISS (2/3: Juventus 2x1 ✅, Osasuna 3x0 ✅, Getafe 0x1 Real Ávila ❌)"
+  },
+  "placaresOficiais": [
+    "Al Hilal 3 × 0 Al Diriyah (Al Hilal & +1.5 ✅)",
+    "Tottenham Hotspur 1 × 1 Fulham (Tottenham 1X ✅)",
+    "Real Jaén 0 × 2 Valencia (Valencia W2 ✅)",
+    "Atlético Paso 1 × 8 Sevilla (Sevilla W2 ✅)",
+    "Juventus 2 × 1 Sassuolo (Over 1.5 ✅)",
+    "SD Amorebieta 0 × 3 Osasuna (Osasuna W2 ✅)",
+    "Real Ávila 1 × 0 Getafe (Zebra Copa del Rey: Getafe perdeu ❌)"
+  ],
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
@@ -20,28 +37,32 @@
     "multiplierGlobal": 2.13,
     "stake": 5.0,
     "potentialReturn": 10.65,
-    "status": "PENDING",
+    "actualReturn": 0.0,
+    "status": "MISS",
     "selections": [
       {
         "match": "Juventus x Sassuolo (17:00 BRT)",
         "competition": "Coppa Italia (Oitavas)",
         "market": "Total Mais de 1.5 Gols no Jogo",
         "odd": 1.26,
-        "status": "PENDING"
+        "status": "HIT",
+        "score": "2x1"
       },
       {
         "match": "Amorebieta x Osasuna (17:00 BRT)",
         "competition": "Copa del Rey",
         "market": "Osasuna Vence (W2)",
         "odd": 1.32,
-        "status": "PENDING"
+        "status": "HIT",
+        "score": "0x3"
       },
       {
         "match": "Real Ávila x Getafe (15:00 BRT)",
         "competition": "Copa del Rey",
         "market": "Getafe Vence (W2)",
         "odd": 1.28,
-        "status": "PENDING"
+        "status": "MISS",
+        "score": "1x0"
       }
     ]
   },
@@ -52,23 +73,28 @@
       "stake": 15.0,
       "multiplier": 1.85,
       "potentialReturn": 27.75,
-      "status": "PENDING",
+      "actualReturn": 27.75,
+      "status": "HIT",
       "stopPoints": [
         {
           "stop": "Stop Point 1 — SAÍDA OFICIAL EM DIA DE COPA (@1.54)",
           "subtotalOdd": 1.54,
           "potentialReturn": 23.10,
+          "actualReturn": 23.10,
+          "status": "HIT",
           "legs": [
-            "Tottenham x Fulham (17:00 BRT - Premier League): Tottenham ou Empate (1X @1.20)",
-            "Real Jaén x Valencia (17:00 BRT - Copa del Rey): Valencia Vence (W2 @1.28)"
+            "Tottenham 1x1 Fulham (Premier League): Tottenham ou Empate (1X @1.20) ➔ HIT",
+            "Real Jaén 0x2 Valencia (Copa del Rey): Valencia Vence (W2 @1.28) ➔ HIT"
           ]
         },
         {
           "stop": "Stop Point 2 — EXPANSÃO COPA DEL REY (@1.85)",
           "subtotalOdd": 1.85,
           "potentialReturn": 27.75,
+          "actualReturn": 27.75,
+          "status": "HIT",
           "legs": [
-            "Stop Point 1 + Atlético Paso x Sevilla (15:00 BRT - Copa del Rey): Sevilla Vence (W2 @1.20)"
+            "Stop Point 1 ✅ + Atlético Paso 1x8 Sevilla (Copa del Rey): Sevilla Vence (W2 @1.20) ➔ HIT"
           ]
         }
       ]
@@ -82,10 +108,11 @@
     "vaultLockedToday": 10.0,
     "multiplier": 1.28,
     "potentialReturn": 32.91,
-    "status": "PENDING",
-    "notes": "RISCO ZERO ABSOLUTO! R$ 10,00 da stake inicial sacados e travados no Cofre (Total no Cofre: R$ 20,00). Operando 100% com lucro da casa (R$ 25,71) em Liga Pura (Saudi Pro League): Al Hilal de Simone Inzaghi (líder absoluto em casa na Kingdom Arena) vs Al Diriyah.",
+    "actualReturn": 32.91,
+    "status": "HIT",
+    "notes": "100% GREEN NO DIA 5 EM RISCO ZERO! Al Hilal 3x0 Al Diriyah ✅! 5/5 no Ciclo 6 — avança para o Dia 6 com R$ 32,91 (+ R$ 10,00 no Cofre)!",
     "legs": [
-      "Al Hilal x Al Diriyah (14:30 BRT - Saudi Pro League): Al Hilal Vence & Mais de 1.5 Gols (@1.28)"
+      "Al Hilal 3x0 Al Diriyah (Saudi Pro League): Al Hilal Vence & Mais de 1.5 Gols (@1.28) ➔ HIT"
     ]
   }
 }
