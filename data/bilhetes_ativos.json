@@ -1,9 +1,9 @@
 {
   "date": "2026-12-05",
   "snapshotId": "FAS_FOOTBALL_2026-12-05_V2_EURO_SATURDAY_PREMATCH_V7_7",
-  "status": "ACTIVE",
+  "status": "PARTIAL_AUDIT",
   "mode": "PRODUCTION_V7_7_LEAGUE_PURE_ANTI_CORRELATION",
-  "notes": "GRADE OFICIAL SÁBADO 05/12/2026 (FAS V7.7 — CUTOFF 09:32 BRT): 100% jogos pré-match a partir das 11:30 BRT em Ligas Puras. INÍCIO OFICIAL DO CICLO REAL DO DESAFIO SOROS HOJE (DIA 1 DE 30 = R$ 10,00) após validação completa no backtest!",
+  "notes": "CONFERE PARCIAL 05/12/2026 (15:00 BRT — ODDS REAIS MELBET): DIA 1 REAL DO SOROS 100% GREEN CRAVADO (Cupom 91897176253 @1.325 -> R$ 13,25)! Supremo (@1.789 -> R$ 8,94) e Super Ataque (@2.785 -> R$ 8,35) seguem VIVOS aguardando jogos da tarde. SAFE (@2.118) caiu no RB Leipzig.",
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
@@ -16,9 +16,10 @@
     "name": "⭐ BILHETE SUPREMO V7.7 — TRIPLA DE GOLS & IMPOSIÇÃO (ZERO W1 SECO ARRISCADO)",
     "type": "FILE_DO_DIA",
     "sport": "Futebol",
-    "multiplierGlobal": 2.09,
+    "multiplierGlobal": 1.789,
     "stake": 5.0,
-    "potentialReturn": 10.45,
+    "potentialReturn": 8.94,
+    "couponId": "91897466019",
     "status": "PENDING",
     "selections": [
       {
@@ -49,9 +50,11 @@
       "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.7 (Stop Points com DNB / Zero Sobreposição)",
       "type": "SAFE",
       "stake": 15.0,
-      "multiplier": 1.95,
-      "potentialReturn": 29.25,
-      "status": "PENDING",
+      "multiplier": 2.118,
+      "potentialReturn": 31.77,
+      "actualReturn": 0.0,
+      "couponId": "91897372319",
+      "status": "MISS",
       "stopPoints": [
         {
           "stop": "Stop Point 1 (Dupla Âncora Liga Pura com DNB @1.56)",
@@ -76,8 +79,9 @@
       "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.7 (Gols & Trocação)",
       "type": "ATTACK",
       "stake": 3.0,
-      "multiplier": 4.14,
-      "potentialReturn": 12.42,
+      "multiplier": 2.785,
+      "potentialReturn": 8.35,
+      "couponId": "91897683483",
       "status": "PENDING",
       "legs": [
         "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Total Mais de 2.5 Gols (@1.55)",
@@ -110,12 +114,14 @@
     "day": 1,
     "targetDays": 30,
     "stake": 10.0,
-    "multiplier": 1.28,
-    "potentialReturn": 12.80,
-    "status": "PENDING",
-    "notes": "Início oficial do Ciclo Real (Dia 1 = R$ 10,00)! Entrada 100% isolada no Bayer Leverkusen em casa contra o lanterna Gladbach desfalcado (Leopold, Robin Hack, Hashioka e Ullrich fora). Meta do Dia 5: sacar os R$ 10,00 pro Cofre e operar em Risco Zero!",
+    "multiplier": 1.325,
+    "potentialReturn": 13.25,
+    "actualReturn": 13.25,
+    "couponId": "91897176253",
+    "status": "HIT",
+    "notes": "100% GREEN NO DIA 1 REAL! Cupom Melbet 91897176253 pago com odd real @1.325 (R$ 10,00 -> R$ 13,25)! Avança para o Dia 2 Real com R$ 13,25!",
     "legs": [
-      "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Bayer Leverkusen Vence (W1 @1.28)"
+      "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Bayer Leverkusen Vence (W1 @1.325) ➔ HIT"
     ]
   }
 }
