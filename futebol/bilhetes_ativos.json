@@ -1,118 +1,121 @@
 {
-  "date": "2026-12-03",
-  "snapshotId": "FAS_FOOTBALL_2026-12-03_V1_SHORT_SLATE_PL_CUPS_V7_7",
-  "status": "SETTLED",
-  "mode": "PRODUCTION_V7_7_SHORT_SLATE_PROTOCOL",
-  "notes": "GRADE DE 03/12/2026 AUDITADA (CONFERE V7.7): Quinta-feira de LUCRO TOTAL no Short Slate Protocol! SOROS DIA 5 100% GREEN (Al Hilal 3x0 -> R$ 32,91 em Risco Zero — 5/5 no Ciclo 6!) + SAFE COMPACTA 100% GREEN NO STOP 1 (@1.54 -> R$ 23,10) E STOP 2 (@1.85 -> R$ 27,75)! Lucro líquido na grade regular: +R$ 7,75 (+38,8% ROI) no Stop 2.",
-  "auditSummary": {
-    "roundResult": "SOROS DIA 5 GREEN (R$ 32,91 — 5/5!) + SAFE 100% GREEN STOP 1 & STOP 2 (R$ 27,75) | ROI +38,8%",
-    "sorosDay5Status": "GREEN_CRAVADO_1_DE_1 (@1.28 -> R$ 32,91 | RISCO ZERO)",
-    "sorosNextDay": 6,
-    "sorosNextStake": 32.91,
-    "safeStatus": "GREEN_TOTAL_STOP_1_E_STOP_2 (Tottenham 1x1 1X ✅, Valencia 2x0 ✅, Sevilla 8x1 ✅ -> R$ 27,75)",
-    "supremoStatus": "MISS (2/3: Juventus 2x1 ✅, Osasuna 3x0 ✅, Getafe 0x1 Real Ávila ❌)"
-  },
-  "placaresOficiais": [
-    "Al Hilal 3 × 0 Al Diriyah (Al Hilal & +1.5 ✅)",
-    "Tottenham Hotspur 1 × 1 Fulham (Tottenham 1X ✅)",
-    "Real Jaén 0 × 2 Valencia (Valencia W2 ✅)",
-    "Atlético Paso 1 × 8 Sevilla (Sevilla W2 ✅)",
-    "Juventus 2 × 1 Sassuolo (Over 1.5 ✅)",
-    "SD Amorebieta 0 × 3 Osasuna (Osasuna W2 ✅)",
-    "Real Ávila 1 × 0 Getafe (Zebra Copa del Rey: Getafe perdeu ❌)"
-  ],
+  "date": "2026-12-05",
+  "snapshotId": "FAS_FOOTBALL_2026-12-05_V2_EURO_SATURDAY_PREMATCH_V7_7",
+  "status": "ACTIVE",
+  "mode": "PRODUCTION_V7_7_LEAGUE_PURE_ANTI_CORRELATION",
+  "notes": "GRADE OFICIAL SÁBADO 05/12/2026 (FAS V7.7 — CUTOFF 09:32 BRT): 100% jogos pré-match a partir das 11:30 BRT em Ligas Puras (Chelsea x Liverpool vetado por já ter iniciado às 09:30; Schalke x Dortmund vetado por ser domingo 06/12; Barcelona Over 3.5 vetado pela lesão de Lamine Yamal). SOROS DIA 6 EM RISCO ZERO ABSOLUTO (R$ 32,91 100% lucro da casa + R$ 20,00 no Cofre) rumo ao Cofre do Dia 7!",
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
-    "attackStake": 0.0,
-    "improvavelStake": 0.0,
-    "totalRegularGrade": 20.0,
-    "sorosIsolatedStake": 25.71,
-    "sorosVaultLocked": 10.0
+    "attackStake": 3.0,
+    "improvavelStake": 2.0,
+    "totalRegularGrade": 25.0,
+    "sorosIsolatedStake": 32.91
   },
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO COMPACTO V7.7 — BUSCANDO 3º GREEN SEGUIDO!",
+    "name": "⭐ BILHETE SUPREMO V7.7 — TRIPLA DE GOLS & IMPOSIÇÃO (ZERO W1 SECO ARRISCADO)",
     "type": "FILE_DO_DIA",
     "sport": "Futebol",
-    "multiplierGlobal": 2.13,
+    "multiplierGlobal": 2.09,
     "stake": 5.0,
-    "potentialReturn": 10.65,
-    "actualReturn": 0.0,
-    "status": "MISS",
+    "potentialReturn": 10.45,
+    "status": "PENDING",
     "selections": [
       {
-        "match": "Juventus x Sassuolo (17:00 BRT)",
-        "competition": "Coppa Italia (Oitavas)",
+        "match": "Eintracht Frankfurt x Werder Bremen (14:30 BRT)",
+        "competition": "Bundesliga",
         "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.26,
-        "status": "HIT",
-        "score": "2x1"
+        "odd": 1.22,
+        "status": "PENDING"
       },
       {
-        "match": "Amorebieta x Osasuna (17:00 BRT)",
-        "competition": "Copa del Rey",
-        "market": "Osasuna Vence (W2)",
-        "odd": 1.32,
-        "status": "HIT",
-        "score": "0x3"
+        "match": "SC Freiburg x TSG Hoffenheim (11:30 BRT)",
+        "competition": "Bundesliga",
+        "market": "Total Mais de 1.5 Gols no Jogo",
+        "odd": 1.24,
+        "status": "PENDING"
       },
       {
-        "match": "Real Ávila x Getafe (15:00 BRT)",
-        "competition": "Copa del Rey",
-        "market": "Getafe Vence (W2)",
-        "odd": 1.28,
-        "status": "MISS",
-        "score": "1x0"
+        "match": "Aston Villa x Crystal Palace (12:00 BRT)",
+        "competition": "Premier League",
+        "market": "Aston Villa ou Empate (1X) & Mais de 1.5 Gols",
+        "odd": 1.38,
+        "status": "PENDING"
       }
     ]
   },
   "structuredTickets": [
     {
-      "name": "🛡️ MÚLTIPLA 1 — SAFE COMPACTA V7.7 (Stop Points / Zero Sobreposição)",
+      "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.7 (Stop Points com DNB / Zero Sobreposição)",
       "type": "SAFE",
       "stake": 15.0,
-      "multiplier": 1.85,
-      "potentialReturn": 27.75,
-      "actualReturn": 27.75,
-      "status": "HIT",
+      "multiplier": 1.95,
+      "potentialReturn": 29.25,
+      "status": "PENDING",
       "stopPoints": [
         {
-          "stop": "Stop Point 1 — SAÍDA OFICIAL EM DIA DE COPA (@1.54)",
-          "subtotalOdd": 1.54,
-          "potentialReturn": 23.10,
-          "actualReturn": 23.10,
-          "status": "HIT",
+          "stop": "Stop Point 1 (Dupla Âncora Liga Pura com DNB @1.56)",
+          "subtotalOdd": 1.56,
+          "potentialReturn": 23.40,
           "legs": [
-            "Tottenham 1x1 Fulham (Premier League): Tottenham ou Empate (1X @1.20) ➔ HIT",
-            "Real Jaén 0x2 Valencia (Copa del Rey): Valencia Vence (W2 @1.28) ➔ HIT"
+            "FC Barcelona x Celta de Vigo (17:00 BRT - La Liga): Barcelona Vence & Mais de 1.5 Gols (@1.24)",
+            "RB Leipzig x FSV Mainz 05 (11:30 BRT - Bundesliga): RB Leipzig Empate Anula Aposta (DNB / Handicap 1 (0) @1.26)"
           ]
         },
         {
-          "stop": "Stop Point 2 — EXPANSÃO COPA DEL REY (@1.85)",
-          "subtotalOdd": 1.85,
-          "potentialReturn": 27.75,
-          "actualReturn": 27.75,
-          "status": "HIT",
+          "stop": "Stop Point 2 — EXPANSÃO PREMIER LEAGUE (@1.95)",
+          "subtotalOdd": 1.95,
+          "potentialReturn": 29.25,
           "legs": [
-            "Stop Point 1 ✅ + Atlético Paso 1x8 Sevilla (Copa del Rey): Sevilla Vence (W2 @1.20) ➔ HIT"
+            "Stop Point 1 + Brentford x Manchester City (17:00 BRT - Premier League): Total Mais de 1.5 Gols (@1.25)"
           ]
         }
+      ]
+    },
+    {
+      "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.7 (Gols & Trocação)",
+      "type": "ATTACK",
+      "stake": 3.0,
+      "multiplier": 4.14,
+      "potentialReturn": 12.42,
+      "status": "PENDING",
+      "legs": [
+        "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Total Mais de 2.5 Gols (@1.55)",
+        "Eintracht Frankfurt x Werder Bremen (14:30 BRT - Bundesliga): Total Mais de 2.5 Gols (@1.62)",
+        "Brentford x Manchester City (17:00 BRT - Premier League): Total Mais de 2.5 Gols (@1.65)"
+      ]
+    },
+    {
+      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.7 (Sistema 6/8 na Melbet)",
+      "type": "IMPROVAVEL",
+      "stake": 2.0,
+      "multiplier": 27.20,
+      "potentialReturn": 54.40,
+      "status": "PENDING",
+      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8'. 100% Ligas Puras de Sábado (todos pós-11:30 BRT).",
+      "legs": [
+        "Bayer Leverkusen x Gladbach (Bundesliga): Leverkusen Vence & Mais de 1.5 Gols (@1.45)",
+        "RB Leipzig x FSV Mainz 05 (Bundesliga): RB Leipzig Vence (W1 @1.57)",
+        "FC Barcelona x Celta de Vigo (La Liga): Barcelona Vence & Mais de 1.5 Gols (@1.24)",
+        "Eintracht Frankfurt x Werder Bremen (Bundesliga): Total Mais de 2.5 Gols (@1.62)",
+        "SC Freiburg x TSG Hoffenheim (Bundesliga): Total Mais de 2.5 Gols (@1.65)",
+        "Brentford x Manchester City (Premier League): Total Mais de 2.5 Gols (@1.65)",
+        "Aston Villa x Crystal Palace (Premier League): Aston Villa Vence (W1 @1.68)",
+        "Villarreal x Real Sociedad (La Liga): Total Mais de 1.5 Gols (@1.30)"
       ]
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO 6 / DIA 5 DE 30 [RISCO ZERO — COFRE ATIVADO!]",
-    "day": 5,
+    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO 6 / DIA 6 DE 30 [RISCO ZERO — RUMO AO COFRE DO DIA 7!]",
+    "day": 6,
     "targetDays": 30,
-    "stake": 25.71,
-    "vaultLockedToday": 10.0,
+    "stake": 32.91,
     "multiplier": 1.28,
-    "potentialReturn": 32.91,
-    "actualReturn": 32.91,
-    "status": "HIT",
-    "notes": "100% GREEN NO DIA 5 EM RISCO ZERO! Al Hilal 3x0 Al Diriyah ✅! 5/5 no Ciclo 6 — avança para o Dia 6 com R$ 32,91 (+ R$ 10,00 no Cofre)!",
+    "potentialReturn": 42.12,
+    "status": "PENDING",
+    "notes": "5/5 no Ciclo 6 em Risco Zero Absoluto! Operando R$ 32,91 (100% lucro da casa) no Bayer Leverkusen em casa contra o lanterna Gladbach desfalcado (Leopold, Robin Hack, Hashioka e Ullrich fora). Se bater hoje, amanhã entramos no Dia 7 (trava +R$ 20,00 no Cofre!).",
     "legs": [
-      "Al Hilal 3x0 Al Diriyah (Saudi Pro League): Al Hilal Vence & Mais de 1.5 Gols (@1.28) ➔ HIT"
+      "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Bayer Leverkusen Vence (W1 @1.28)"
     ]
   }
 }
