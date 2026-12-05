@@ -4,7 +4,7 @@
   "snapshotId": "FAS_BASKETBALL_2026-12-05_V2_2_SHORT_SLATE_CUP_FINAL",
   "mode": "PRODUCTION_V2_2_SHORT_SLATE_PROTOCOL",
   "status": "ACTIVE",
-  "notes": "GRADE COMPACTA NBA SÁBADO 05/12/2026 (SHORT SLATE PROTOCOL V2.2 — APENAS 2 JOGOS DA EMIRATES NBA CUP): Auditoria Injury Report aplicada! Cade Cunningham CONFIRMADO FORA nos Pistons (Celtics favorito -2.5 em Detroit!). Soros NBA Dia 3 (R$ 17,96 — 2/2 nos Gates V2.2) isolado no Jogo 1 com Spread Positivo Elástico +4.5 (7 pts de colchão!). Supremo isolado no Jogo 2 (Blazers ML).",
+  "notes": "GRADE COMPACTA NBA SÁBADO 05/12/2026 (SHORT SLATE PROTOCOL V2.2 — APENAS 2 JOGOS DA EMIRATES NBA CUP): INÍCIO OFICIAL DO CICLO REAL DO SOROS NBA HOJE (DIA 1 DE 30 = R$ 10,00)! Cade Cunningham confirmado fora nos Pistons (Celtics favorito -2.5 em Detroit). Soros Dia 1 isolado no Jogo 1 (+4.5 com 7 pts de colchão!). Supremo isolado no Jogo 2 (Blazers ML).",
   "supremoTicket": {
     "name": "⭐ BILHETE SUPREMO NBA CUP V2.2 — MANDO DE QUADRA (ISOLADO NO JOGO 2)",
     "type": "SINGLE_ELITE_NBA_CUP",
@@ -32,14 +32,14 @@
     "stopPoints": []
   },
   "sorosTicket": {
-    "name": "🎯 DESAFIO SOROS BASQUETE — DIA 3 DE 30 [ISOLADO NO JOGO 1 — CADE FORA NOS PISTONS!]",
-    "type": "SOROS_DAY_3",
-    "currentDay": 3,
-    "stake": 17.96,
+    "name": "🎯 DESAFIO SOROS BASQUETE — CICLO REAL / DIA 1 DE 30 [INÍCIO OFICIAL!]",
+    "type": "SOROS_DAY_1",
+    "currentDay": 1,
+    "stake": 10.0,
     "multiplier": 1.34,
-    "potentialReturn": 24.07,
+    "potentialReturn": 13.40,
     "status": "PENDING",
-    "notes": "2/2 nos Portões V2.2! Cade Cunningham confirmado fora nos Pistons; Celtics virou favorito -2.5 em Detroit. Pelo Gate 2 (sem Road ML seco), compramos +4.5 de colchão (7 pontos de margem!) na Melbet.",
+    "notes": "Início oficial do Ciclo Real NBA (Dia 1 = R$ 10,00)! Cade Cunningham confirmado fora nos Pistons; Celtics virou favorito -2.5 em Detroit. Pelo Gate 2 (sem Road ML seco), compramos +4.5 de colchão (7 pontos de margem!) na Melbet.",
     "legs": [
       "Boston Celtics @ Detroit Pistons (21:30 BRT - NBA Cup Quarterfinal): Boston Celtics +4.5 Spread Positivo Elástico (@1.34)"
     ]

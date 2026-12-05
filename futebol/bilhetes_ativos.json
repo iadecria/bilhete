@@ -3,14 +3,14 @@
   "snapshotId": "FAS_FOOTBALL_2026-12-05_V2_EURO_SATURDAY_PREMATCH_V7_7",
   "status": "ACTIVE",
   "mode": "PRODUCTION_V7_7_LEAGUE_PURE_ANTI_CORRELATION",
-  "notes": "GRADE OFICIAL SÁBADO 05/12/2026 (FAS V7.7 — CUTOFF 09:32 BRT): 100% jogos pré-match a partir das 11:30 BRT em Ligas Puras (Chelsea x Liverpool vetado por já ter iniciado às 09:30; Schalke x Dortmund vetado por ser domingo 06/12; Barcelona Over 3.5 vetado pela lesão de Lamine Yamal). SOROS DIA 6 EM RISCO ZERO ABSOLUTO (R$ 32,91 100% lucro da casa + R$ 20,00 no Cofre) rumo ao Cofre do Dia 7!",
+  "notes": "GRADE OFICIAL SÁBADO 05/12/2026 (FAS V7.7 — CUTOFF 09:32 BRT): 100% jogos pré-match a partir das 11:30 BRT em Ligas Puras. INÍCIO OFICIAL DO CICLO REAL DO DESAFIO SOROS HOJE (DIA 1 DE 30 = R$ 10,00) após validação completa no backtest!",
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
     "attackStake": 3.0,
     "improvavelStake": 2.0,
     "totalRegularGrade": 25.0,
-    "sorosIsolatedStake": 32.91
+    "sorosIsolatedStake": 10.0
   },
   "supremoTicket": {
     "name": "⭐ BILHETE SUPREMO V7.7 — TRIPLA DE GOLS & IMPOSIÇÃO (ZERO W1 SECO ARRISCADO)",
@@ -106,14 +106,14 @@
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO 6 / DIA 6 DE 30 [RISCO ZERO — RUMO AO COFRE DO DIA 7!]",
-    "day": 6,
+    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 1 DE 30 [INÍCIO OFICIAL!]",
+    "day": 1,
     "targetDays": 30,
-    "stake": 32.91,
+    "stake": 10.0,
     "multiplier": 1.28,
-    "potentialReturn": 42.12,
+    "potentialReturn": 12.80,
     "status": "PENDING",
-    "notes": "5/5 no Ciclo 6 em Risco Zero Absoluto! Operando R$ 32,91 (100% lucro da casa) no Bayer Leverkusen em casa contra o lanterna Gladbach desfalcado (Leopold, Robin Hack, Hashioka e Ullrich fora). Se bater hoje, amanhã entramos no Dia 7 (trava +R$ 20,00 no Cofre!).",
+    "notes": "Início oficial do Ciclo Real (Dia 1 = R$ 10,00)! Entrada 100% isolada no Bayer Leverkusen em casa contra o lanterna Gladbach desfalcado (Leopold, Robin Hack, Hashioka e Ullrich fora). Meta do Dia 5: sacar os R$ 10,00 pro Cofre e operar em Risco Zero!",
     "legs": [
       "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Bayer Leverkusen Vence (W1 @1.28)"
     ]

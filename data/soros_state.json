@@ -1,12 +1,14 @@
 {
   "project": "FAS 3 - DESAFIO SOROS 30 DIAS",
-  "startDate": "2026-09-25",
+  "mode": "LIVE_REAL_CYCLE_1",
+  "startDate": "2026-12-05",
   "initialStake": 10.0,
-  "currentStake": 32.91,
-  "currentDay": 6,
+  "currentStake": 10.0,
+  "currentDay": 1,
   "targetDays": 30,
   "status": "ACTIVE",
-  "vaultProfit": 20.0,
+  "vaultProfit": 0.0,
+  "notes": "Início oficial do Ciclo Real com banca própria em 05/12/2026 (Dia 1 = R$ 10,00). Entradas anteriores em 'history' correspondem à fase de backtest/validação.",
   "vaultRules": {
     "day5Lock": 10.0,
     "day7Lock": 20.0,
