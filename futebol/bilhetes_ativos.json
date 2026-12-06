@@ -1,45 +1,44 @@
 {
-  "date": "2026-12-05",
-  "snapshotId": "FAS_FOOTBALL_2026-12-05_V2_EURO_SATURDAY_PREMATCH_V7_7",
-  "status": "PARTIAL_AUDIT",
-  "mode": "PRODUCTION_V7_7_LEAGUE_PURE_ANTI_CORRELATION",
-  "notes": "CONFERE PARCIAL 05/12/2026 (15:00 BRT — ODDS REAIS MELBET): DIA 1 REAL DO SOROS 100% GREEN CRAVADO (Cupom 91897176253 @1.325 -> R$ 13,25)! Supremo (@1.789 -> R$ 8,94) e Super Ataque (@2.785 -> R$ 8,35) seguem VIVOS aguardando jogos da tarde. SAFE (@2.118) caiu no RB Leipzig.",
+  "date": "2026-12-06",
+  "snapshotId": "FAS_FOOTBALL_2026-12-06_V1_SUNDAY_SHORT_SLATE_V7_8",
+  "status": "ACTIVE",
+  "mode": "PRODUCTION_V7_8_SHORT_SLATE_PROTOCOL",
+  "notes": "GRADE OFICIAL DOMINGO 06/12/2026 (FAS V7.8 — CUTOFF 13:40 BRT): Somente jogos pré-match a partir das 15:00 BRT (jogos da manhã/13:30-14:00 vetados por integridade temporal). Short Slate Protocol ativo (Ataque e Sistema 6/8 suspensos — grade regular enxuta de R$ 20,00). CICLO REAL SOROS DIA 2 DE 30 (R$ 13,25) 100% isolado no AC Milan (4 vitórias seguidas vs Parma de 3 derrotas seguidas fora).",
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
-    "attackStake": 3.0,
-    "improvavelStake": 2.0,
-    "totalRegularGrade": 25.0,
-    "sorosIsolatedStake": 10.0
+    "attackStake": 0.0,
+    "improvavelStake": 0.0,
+    "totalRegularGrade": 20.0,
+    "sorosIsolatedStake": 13.25
   },
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO V7.7 — TRIPLA DE GOLS & IMPOSIÇÃO (ZERO W1 SECO ARRISCADO)",
+    "name": "⭐ BILHETE SUPREMO COMPACTO V7.8 — 3/4 GREENS NOS ÚLTIMOS DIAS!",
     "type": "FILE_DO_DIA",
     "sport": "Futebol",
-    "multiplierGlobal": 1.789,
+    "multiplierGlobal": 2.21,
     "stake": 5.0,
-    "potentialReturn": 8.94,
-    "couponId": "91897466019",
+    "potentialReturn": 11.05,
     "status": "PENDING",
     "selections": [
       {
-        "match": "Eintracht Frankfurt x Werder Bremen (14:30 BRT)",
-        "competition": "Bundesliga",
+        "match": "Estoril x Vitória de Guimarães (15:00 BRT)",
+        "competition": "Liga Portugal",
         "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.22,
+        "odd": 1.28,
         "status": "PENDING"
       },
       {
-        "match": "SC Freiburg x TSG Hoffenheim (11:30 BRT)",
-        "competition": "Bundesliga",
+        "match": "Olympique de Marseille x Nice (16:45 BRT)",
+        "competition": "Ligue 1",
         "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.24,
+        "odd": 1.25,
         "status": "PENDING"
       },
       {
-        "match": "Aston Villa x Crystal Palace (12:00 BRT)",
-        "competition": "Premier League",
-        "market": "Aston Villa ou Empate (1X) & Mais de 1.5 Gols",
+        "match": "Grêmio x Palmeiras (16:00 BRT)",
+        "competition": "Copa do Brasil (Final - Jogo Único)",
+        "market": "Palmeiras ou Empate (X2) & Menos de 3.5 Gols",
         "odd": 1.38,
         "status": "PENDING"
       }
@@ -47,81 +46,44 @@
   },
   "structuredTickets": [
     {
-      "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.7 (Stop Points com DNB / Zero Sobreposição)",
+      "name": "🛡️ MÚLTIPLA 1 — SAFE COMPACTA V7.8 (Stop Points com DNB / Zero Sobreposição com Soros)",
       "type": "SAFE",
       "stake": 15.0,
-      "multiplier": 2.118,
-      "potentialReturn": 31.77,
-      "actualReturn": 0.0,
-      "couponId": "91897372319",
-      "status": "MISS",
+      "multiplier": 1.90,
+      "potentialReturn": 28.50,
+      "status": "PENDING",
       "stopPoints": [
         {
-          "stop": "Stop Point 1 (Dupla Âncora Liga Pura com DNB @1.56)",
-          "subtotalOdd": 1.56,
-          "potentialReturn": 23.40,
+          "stop": "Stop Point 1 (Dupla Âncora Protegida @1.52)",
+          "subtotalOdd": 1.52,
+          "potentialReturn": 22.80,
           "legs": [
-            "FC Barcelona x Celta de Vigo (17:00 BRT - La Liga): Barcelona Vence & Mais de 1.5 Gols (@1.24)",
-            "RB Leipzig x FSV Mainz 05 (11:30 BRT - Bundesliga): RB Leipzig Empate Anula Aposta (DNB / Handicap 1 (0) @1.26)"
+            "Atlético de Madrid x Real Betis (17:00 BRT - La Liga): Atlético de Madrid Empate Anula Aposta (DNB / Handicap 1 (0) @1.22)",
+            "Grêmio x Palmeiras (16:00 BRT - Final Copa do Brasil): Total Menos de 3.5 Gols no Jogo (@1.25)"
           ]
         },
         {
-          "stop": "Stop Point 2 — EXPANSÃO PREMIER LEAGUE (@1.95)",
-          "subtotalOdd": 1.95,
-          "potentialReturn": 29.25,
+          "stop": "Stop Point 2 — EXPANSÃO LIGUE 1 (@1.90)",
+          "subtotalOdd": 1.90,
+          "potentialReturn": 28.50,
           "legs": [
-            "Stop Point 1 + Brentford x Manchester City (17:00 BRT - Premier League): Total Mais de 1.5 Gols (@1.25)"
+            "Stop Point 1 + Olympique de Marseille x Nice (16:45 BRT - Ligue 1): Total Mais de 1.5 Gols (@1.25)"
           ]
         }
-      ]
-    },
-    {
-      "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.7 (Gols & Trocação)",
-      "type": "ATTACK",
-      "stake": 3.0,
-      "multiplier": 2.785,
-      "potentialReturn": 8.35,
-      "couponId": "91897683483",
-      "status": "PENDING",
-      "legs": [
-        "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Total Mais de 2.5 Gols (@1.55)",
-        "Eintracht Frankfurt x Werder Bremen (14:30 BRT - Bundesliga): Total Mais de 2.5 Gols (@1.62)",
-        "Brentford x Manchester City (17:00 BRT - Premier League): Total Mais de 2.5 Gols (@1.65)"
-      ]
-    },
-    {
-      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.7 (Sistema 6/8 na Melbet)",
-      "type": "IMPROVAVEL",
-      "stake": 2.0,
-      "multiplier": 27.20,
-      "potentialReturn": 54.40,
-      "status": "PENDING",
-      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8'. 100% Ligas Puras de Sábado (todos pós-11:30 BRT).",
-      "legs": [
-        "Bayer Leverkusen x Gladbach (Bundesliga): Leverkusen Vence & Mais de 1.5 Gols (@1.45)",
-        "RB Leipzig x FSV Mainz 05 (Bundesliga): RB Leipzig Vence (W1 @1.57)",
-        "FC Barcelona x Celta de Vigo (La Liga): Barcelona Vence & Mais de 1.5 Gols (@1.24)",
-        "Eintracht Frankfurt x Werder Bremen (Bundesliga): Total Mais de 2.5 Gols (@1.62)",
-        "SC Freiburg x TSG Hoffenheim (Bundesliga): Total Mais de 2.5 Gols (@1.65)",
-        "Brentford x Manchester City (Premier League): Total Mais de 2.5 Gols (@1.65)",
-        "Aston Villa x Crystal Palace (Premier League): Aston Villa Vence (W1 @1.68)",
-        "Villarreal x Real Sociedad (La Liga): Total Mais de 1.5 Gols (@1.30)"
       ]
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 1 DE 30 [INÍCIO OFICIAL!]",
-    "day": 1,
+    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 2 DE 30 [ISOLADO SAN SIRO]",
+    "day": 2,
     "targetDays": 30,
-    "stake": 10.0,
-    "multiplier": 1.325,
-    "potentialReturn": 13.25,
-    "actualReturn": 13.25,
-    "couponId": "91897176253",
-    "status": "HIT",
-    "notes": "100% GREEN NO DIA 1 REAL! Cupom Melbet 91897176253 pago com odd real @1.325 (R$ 10,00 -> R$ 13,25)! Avança para o Dia 2 Real com R$ 13,25!",
+    "stake": 13.25,
+    "multiplier": 1.25,
+    "potentialReturn": 16.56,
+    "status": "PENDING",
+    "notes": "Dia 2 do Ciclo Real (após Dia 1 GREEN @1.325 no Leverkusen 3x1!). Isolamento total no AC Milan em casa no San Siro (4 vitórias seguidas) contra Parma (3 derrotas seguidas fora).",
     "legs": [
-      "Bayer Leverkusen x Borussia Mönchengladbach (11:30 BRT - Bundesliga): Bayer Leverkusen Vence (W1 @1.325) ➔ HIT"
+      "AC Milan x Parma (16:45 BRT - Serie A): AC Milan Vence (W1 @1.25)"
     ]
   }
 }
