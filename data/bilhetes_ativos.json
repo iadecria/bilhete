@@ -1,89 +1,66 @@
 {
   "date": "2026-12-06",
   "snapshotId": "FAS_FOOTBALL_2026-12-06_V1_SUNDAY_SHORT_SLATE_V7_8",
-  "status": "ACTIVE",
-  "mode": "PRODUCTION_V7_8_SHORT_SLATE_PROTOCOL",
-  "notes": "GRADE OFICIAL DOMINGO 06/12/2026 (FAS V7.8 — CUTOFF 13:40 BRT): Somente jogos pré-match a partir das 15:00 BRT (jogos da manhã/13:30-14:00 vetados por integridade temporal). Short Slate Protocol ativo (Ataque e Sistema 6/8 suspensos — grade regular enxuta de R$ 20,00). CICLO REAL SOROS DIA 2 DE 30 (R$ 13,25) 100% isolado no AC Milan (4 vitórias seguidas vs Parma de 3 derrotas seguidas fora).",
+  "status": "SETTLED_UNPLAYED",
+  "mode": "BACKTEST_ONLY_USER_SKIPPED",
+  "notes": "CONFERE BACKTEST 06/12/2026 (ENTRADAS NÃO REALIZADAS PELO USUÁRIO): Soros Real preservado intacto no Dia 2 (R$ 13,25) sem alteração. No backtest, a leitura do Soros bateu novamente (AC Milan 1x0 Parma W1 ✅ — escolha por ML puro sem Over 1.5 salvou!), enquanto a Grade Regular teria tomado RED no jogo maluco Atlético Madrid 5x6 Betis e nos placares econômicos Marseille 1x0 e Estoril 0x0.",
+  "auditSummary": {
+    "roundResult": "UNPLAYED (BACKTEST): SOROS TERIA DADO GREEN (MILAN 1x0 ✅) | SAFE & SUPREMO TERIAM DADO RED",
+    "sorosRealState": "CONGELADO_NO_DIA_2 (R$ 13,25 — aguardando próxima entrada real)",
+    "sorosBacktestStatus": "WOULD_HIT (AC Milan 1x0 Parma -> W1 ✅)",
+    "safeBacktestStatus": "WOULD_MISS (Palmeiras 2x1 Under 3.5 ✅, mas Atlético Madrid 5x6 Betis ❌)",
+    "supremoBacktestStatus": "WOULD_MISS (Palmeiras 2x1 X2 & Under 3.5 ✅, mas Marseille 1x0 ❌ e Estoril 0x0 ❌)"
+  },
+  "placaresOficiais": [
+    "AC Milan 1 × 0 Parma (Milan W1 ✅)",
+    "Grêmio 1 × 2 Palmeiras — Final Copa do Brasil (Under 3.5 ✅, Palmeiras X2 & Under 3.5 ✅)",
+    "Atlético de Madrid 5 × 6 Real Betis (Placar atípico de 11 gols: Atlético DNB ❌)",
+    "Olympique de Marseille 1 × 0 Nice (Over 1.5 ❌)",
+    "Estoril 0 × 0 Vitória de Guimarães (Over 1.5 ❌)"
+  ],
   "bankrollAllocation": {
-    "safeStake": 15.0,
-    "supremoStake": 5.0,
+    "safeStake": 0.0,
+    "supremoStake": 0.0,
     "attackStake": 0.0,
     "improvavelStake": 0.0,
-    "totalRegularGrade": 20.0,
-    "sorosIsolatedStake": 13.25
+    "totalRegularGrade": 0.0,
+    "sorosIsolatedStake": 0.0
   },
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO COMPACTO V7.8 — 3/4 GREENS NOS ÚLTIMOS DIAS!",
+    "name": "⭐ BILHETE SUPREMO COMPACTO V7.8 [NÃO JOGADO / BACKTEST]",
     "type": "FILE_DO_DIA",
     "sport": "Futebol",
     "multiplierGlobal": 2.21,
-    "stake": 5.0,
-    "potentialReturn": 11.05,
-    "status": "PENDING",
+    "stake": 0.0,
+    "actualReturn": 0.0,
+    "status": "UNPLAYED_WOULD_MISS",
     "selections": [
-      {
-        "match": "Estoril x Vitória de Guimarães (15:00 BRT)",
-        "competition": "Liga Portugal",
-        "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.28,
-        "status": "PENDING"
-      },
-      {
-        "match": "Olympique de Marseille x Nice (16:45 BRT)",
-        "competition": "Ligue 1",
-        "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.25,
-        "status": "PENDING"
-      },
-      {
-        "match": "Grêmio x Palmeiras (16:00 BRT)",
-        "competition": "Copa do Brasil (Final - Jogo Único)",
-        "market": "Palmeiras ou Empate (X2) & Menos de 3.5 Gols",
-        "odd": 1.38,
-        "status": "PENDING"
-      }
+      { "match": "Estoril x Vitória de Guimarães", "market": "Total Mais de 1.5 Gols", "odd": 1.28, "status": "MISS", "score": "0x0" },
+      { "match": "Olympique de Marseille x Nice", "market": "Total Mais de 1.5 Gols", "odd": 1.25, "status": "MISS", "score": "1x0" },
+      { "match": "Grêmio x Palmeiras", "market": "Palmeiras X2 & Menos de 3.5 Gols", "odd": 1.38, "status": "HIT", "score": "1x2" }
     ]
   },
   "structuredTickets": [
     {
-      "name": "🛡️ MÚLTIPLA 1 — SAFE COMPACTA V7.8 (Stop Points com DNB / Zero Sobreposição com Soros)",
+      "name": "🛡️ MÚLTIPLA 1 — SAFE COMPACTA V7.8 [NÃO JOGADO / BACKTEST]",
       "type": "SAFE",
-      "stake": 15.0,
+      "stake": 0.0,
       "multiplier": 1.90,
-      "potentialReturn": 28.50,
-      "status": "PENDING",
-      "stopPoints": [
-        {
-          "stop": "Stop Point 1 (Dupla Âncora Protegida @1.52)",
-          "subtotalOdd": 1.52,
-          "potentialReturn": 22.80,
-          "legs": [
-            "Atlético de Madrid x Real Betis (17:00 BRT - La Liga): Atlético de Madrid Empate Anula Aposta (DNB / Handicap 1 (0) @1.22)",
-            "Grêmio x Palmeiras (16:00 BRT - Final Copa do Brasil): Total Menos de 3.5 Gols no Jogo (@1.25)"
-          ]
-        },
-        {
-          "stop": "Stop Point 2 — EXPANSÃO LIGUE 1 (@1.90)",
-          "subtotalOdd": 1.90,
-          "potentialReturn": 28.50,
-          "legs": [
-            "Stop Point 1 + Olympique de Marseille x Nice (16:45 BRT - Ligue 1): Total Mais de 1.5 Gols (@1.25)"
-          ]
-        }
-      ]
+      "actualReturn": 0.0,
+      "status": "UNPLAYED_WOULD_MISS"
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 2 DE 30 [ISOLADO SAN SIRO]",
+    "name": "🔥 DESAFIO SOROS — DIA 2 REAL [NÃO JOGADO — MANTIDO NO DIA 2 COM R$ 13,25]",
     "day": 2,
     "targetDays": 30,
-    "stake": 13.25,
+    "stake": 0.0,
     "multiplier": 1.25,
-    "potentialReturn": 16.56,
-    "status": "PENDING",
-    "notes": "Dia 2 do Ciclo Real (após Dia 1 GREEN @1.325 no Leverkusen 3x1!). Isolamento total no AC Milan em casa no San Siro (4 vitórias seguidas) contra Parma (3 derrotas seguidas fora).",
+    "actualReturn": 0.0,
+    "status": "UNPLAYED_WOULD_HIT",
+    "notes": "Entrada não realizada pelo usuário. No backtest, AC Milan 1x0 Parma teria dado GREEN! Banca real do Soros permanece intacta no Dia 2 (R$ 13,25).",
     "legs": [
-      "AC Milan x Parma (16:45 BRT - Serie A): AC Milan Vence (W1 @1.25)"
+      "AC Milan 1x0 Parma (Serie A): AC Milan Vence (W1 @1.25) ➔ WOULD_HIT"
     ]
   }
 }
