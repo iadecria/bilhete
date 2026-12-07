@@ -1,66 +1,58 @@
 {
-  "date": "2026-12-06",
-  "snapshotId": "FAS_FOOTBALL_2026-12-06_V1_SUNDAY_SHORT_SLATE_V7_8",
-  "status": "SETTLED_UNPLAYED",
-  "mode": "BACKTEST_ONLY_USER_SKIPPED",
-  "notes": "CONFERE BACKTEST 06/12/2026 (ENTRADAS NÃO REALIZADAS PELO USUÁRIO): Soros Real preservado intacto no Dia 2 (R$ 13,25) sem alteração. No backtest, a leitura do Soros bateu novamente (AC Milan 1x0 Parma W1 ✅ — escolha por ML puro sem Over 1.5 salvou!), enquanto a Grade Regular teria tomado RED no jogo maluco Atlético Madrid 5x6 Betis e nos placares econômicos Marseille 1x0 e Estoril 0x0.",
-  "auditSummary": {
-    "roundResult": "UNPLAYED (BACKTEST): SOROS TERIA DADO GREEN (MILAN 1x0 ✅) | SAFE & SUPREMO TERIAM DADO RED",
-    "sorosRealState": "CONGELADO_NO_DIA_2 (R$ 13,25 — aguardando próxima entrada real)",
-    "sorosBacktestStatus": "WOULD_HIT (AC Milan 1x0 Parma -> W1 ✅)",
-    "safeBacktestStatus": "WOULD_MISS (Palmeiras 2x1 Under 3.5 ✅, mas Atlético Madrid 5x6 Betis ❌)",
-    "supremoBacktestStatus": "WOULD_MISS (Palmeiras 2x1 X2 & Under 3.5 ✅, mas Marseille 1x0 ❌ e Estoril 0x0 ❌)"
-  },
-  "placaresOficiais": [
-    "AC Milan 1 × 0 Parma (Milan W1 ✅)",
-    "Grêmio 1 × 2 Palmeiras — Final Copa do Brasil (Under 3.5 ✅, Palmeiras X2 & Under 3.5 ✅)",
-    "Atlético de Madrid 5 × 6 Real Betis (Placar atípico de 11 gols: Atlético DNB ❌)",
-    "Olympique de Marseille 1 × 0 Nice (Over 1.5 ❌)",
-    "Estoril 0 × 0 Vitória de Guimarães (Over 1.5 ❌)"
-  ],
+  "date": "2026-12-07",
+  "snapshotId": "FAS_FOOTBALL_2026-12-07_V1_MONDAY_ULTRA_SHORT_SLATE_V7_8",
+  "status": "ACTIVE",
+  "mode": "PRODUCTION_V7_8_ULTRA_SHORT_SLATE",
+  "notes": "GRADE ULTRA-ENXUTA SEGUNDA-FEIRA 07/12/2026 (FAS V7.8): Segunda-feira com apenas 3 jogos de ligas Top 5. Aplicada a lição de 06/12: VETADOS Fiorentina W1 (16ª em crise em casa) e Alverca x Moreirense (meio de tabela português). Supremo, Super Ataque e Sistema 6/8 AUTOMATICAMENTE SUSPENSOS para não reciclar jogos. Foco cirúrgico: SOROS DIA 2 REAL (R$ 13,25) isolado no Sevilla (5º vs lanterna Málaga) + DUPLA SAFE limpa (R$ 15,00) com zero sobreposição.",
   "bankrollAllocation": {
-    "safeStake": 0.0,
+    "safeStake": 15.0,
     "supremoStake": 0.0,
     "attackStake": 0.0,
     "improvavelStake": 0.0,
-    "totalRegularGrade": 0.0,
-    "sorosIsolatedStake": 0.0
+    "totalRegularGrade": 15.0,
+    "sorosIsolatedStake": 13.25
   },
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO COMPACTO V7.8 [NÃO JOGADO / BACKTEST]",
-    "type": "FILE_DO_DIA",
+    "name": "⭐ BILHETE SUPREMO — SUSPENSO (ULTRA SHORT SLATE DE SEGUNDA-FEIRA)",
+    "type": "SUSPENDED_SHORT_SLATE",
     "sport": "Futebol",
-    "multiplierGlobal": 2.21,
+    "multiplierGlobal": 0.0,
     "stake": 0.0,
-    "actualReturn": 0.0,
-    "status": "UNPLAYED_WOULD_MISS",
-    "selections": [
-      { "match": "Estoril x Vitória de Guimarães", "market": "Total Mais de 1.5 Gols", "odd": 1.28, "status": "MISS", "score": "0x0" },
-      { "match": "Olympique de Marseille x Nice", "market": "Total Mais de 1.5 Gols", "odd": 1.25, "status": "MISS", "score": "1x0" },
-      { "match": "Grêmio x Palmeiras", "market": "Palmeiras X2 & Menos de 3.5 Gols", "odd": 1.38, "status": "HIT", "score": "1x2" }
-    ]
+    "status": "SUSPENDED",
+    "selections": []
   },
   "structuredTickets": [
     {
-      "name": "🛡️ MÚLTIPLA 1 — SAFE COMPACTA V7.8 [NÃO JOGADO / BACKTEST]",
+      "name": "🛡️ MÚLTIPLA 1 — SAFE ULTRA-ENXUTA V7.8 (Dupla Limpa com DNB / Zero Sobreposição)",
       "type": "SAFE",
-      "stake": 0.0,
-      "multiplier": 1.90,
-      "actualReturn": 0.0,
-      "status": "UNPLAYED_WOULD_MISS"
+      "stake": 15.0,
+      "multiplier": 1.56,
+      "potentialReturn": 23.40,
+      "status": "PENDING",
+      "stopPoints": [
+        {
+          "stop": "Dupla Única Limpa (@1.56 — Saída Oficial)",
+          "subtotalOdd": 1.56,
+          "potentialReturn": 23.40,
+          "legs": [
+            "Hibernian x Rangers (17:00 BRT - Escócia): Rangers Empate Anula Aposta (DNB / Handicap 2 (0) @1.24)",
+            "Venezia x Sassuolo (14:30 BRT - Serie A): Total Menos de 3.5 Gols (@1.26)"
+          ]
+        }
+      ]
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS — DIA 2 REAL [NÃO JOGADO — MANTIDO NO DIA 2 COM R$ 13,25]",
+    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 2 DE 30 [ISOLADO LA LIGA]",
     "day": 2,
     "targetDays": 30,
-    "stake": 0.0,
-    "multiplier": 1.25,
-    "actualReturn": 0.0,
-    "status": "UNPLAYED_WOULD_HIT",
-    "notes": "Entrada não realizada pelo usuário. No backtest, AC Milan 1x0 Parma teria dado GREEN! Banca real do Soros permanece intacta no Dia 2 (R$ 13,25).",
+    "stake": 13.25,
+    "multiplier": 1.44,
+    "potentialReturn": 19.08,
+    "status": "PENDING",
+    "notes": "Dia 2 do Ciclo Real (R$ 13,25 vindos do Leverkusen 3x1!). Isolamento total no Sevilla (5º colocado em grande fase: 8x1 na Copa + 4x2 na Real Sociedad) em casa contra o lanterna Málaga (20º com apenas 5 pontos e zero vitórias fora).",
     "legs": [
-      "AC Milan 1x0 Parma (Serie A): AC Milan Vence (W1 @1.25) ➔ WOULD_HIT"
+      "Sevilla x Málaga (17:00 BRT - La Liga): Sevilla Vence (W1 @1.44)"
     ]
   }
 }
