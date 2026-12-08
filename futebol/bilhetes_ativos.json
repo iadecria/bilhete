@@ -1,9 +1,21 @@
 {
   "date": "2026-12-07",
   "snapshotId": "FAS_FOOTBALL_2026-12-07_V1_MONDAY_ULTRA_SHORT_SLATE_V7_8",
-  "status": "ACTIVE",
+  "status": "SETTLED",
   "mode": "PRODUCTION_V7_8_ULTRA_SHORT_SLATE",
-  "notes": "GRADE ULTRA-ENXUTA SEGUNDA-FEIRA 07/12/2026 (FAS V7.8): Segunda-feira com apenas 3 jogos de ligas Top 5. Aplicada a lição de 06/12: VETADOS Fiorentina W1 (16ª em crise em casa) e Alverca x Moreirense (meio de tabela português). Supremo, Super Ataque e Sistema 6/8 AUTOMATICAMENTE SUSPENSOS para não reciclar jogos. Foco cirúrgico: SOROS DIA 2 REAL (R$ 13,25) isolado no Sevilla (5º vs lanterna Málaga) + DUPLA SAFE limpa (R$ 15,00) com zero sobreposição.",
+  "notes": "CONFERE OFICIAL SEGUNDA-FEIRA 07/12/2026: GABARITO 100% NO MODELO (3 DE 3 JOGOS CRAVADOS!). SOROS DIA 2 REAL 100% GREEN (Cupom 92027063393 — Sevilla 6x1 Málaga @1.45 -> R$ 19,21! 2/2 no Ciclo Real!). Na SAFE, ambos os jogos bateram no modelo (Hibernian 1x2 Rangers ✅ + Venezia 2x1 Sassuolo Under 3.5 ✅); o usuário fez cashout preventivo de R$ 14,00 por ter selecionado o jogo da Copa da Liga do dia 13 (perda mínima de -R$ 1,00; lucro líquido real do dia: +R$ 4,96!).",
+  "auditSummary": {
+    "roundResult": "MODELO 100% GREEN (3/3) | SOROS DIA 2 REAL GREEN (R$ 19,21) | LUCRO REAL DO DIA: +R$ 4,96",
+    "sorosDay2Status": "GREEN_CRAVADO_1_DE_1 (Sevilla 6x1 Málaga @1.45 -> R$ 19,21 | 2/2 REAL!)",
+    "sorosNextDay": 3,
+    "sorosNextStake": 19.21,
+    "safeStatus": "MODEL_HIT_2_OF_2 (Rangers 2x1 ✅, Venezia 2x1 Under 3.5 ✅) | USER_CASHED_OUT_R$14 (cupom 92027230057)"
+  },
+  "placaresOficiais": [
+    "Sevilla 6 × 1 Málaga (Sevilla W1 @1.45 ✅)",
+    "Hibernian 1 × 2 Rangers (Rangers DNB @1.24 ✅)",
+    "Venezia 2 × 1 Sassuolo (Total Menos de 3.5 Gols @1.26 ✅)"
+  ],
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 0.0,
@@ -28,15 +40,19 @@
       "stake": 15.0,
       "multiplier": 1.56,
       "potentialReturn": 23.40,
-      "status": "PENDING",
+      "actualReturn": 14.0,
+      "couponId": "92027230057",
+      "status": "CASHED_OUT_MODEL_HIT",
+      "notes": "Modelo cravou 2/2 (Hibernian 1x2 Rangers ✅ + Venezia 2x1 Sassuolo Under 3.5 ✅). Usuário vendeu o cupom por R$ 14,00 (-R$ 1,00) ao notar que havia clicado no Rangers da Copa do dia 13.",
       "stopPoints": [
         {
           "stop": "Dupla Única Limpa (@1.56 — Saída Oficial)",
           "subtotalOdd": 1.56,
           "potentialReturn": 23.40,
+          "status": "HIT",
           "legs": [
-            "Hibernian x Rangers (17:00 BRT - Escócia): Rangers Empate Anula Aposta (DNB / Handicap 2 (0) @1.24)",
-            "Venezia x Sassuolo (14:30 BRT - Serie A): Total Menos de 3.5 Gols (@1.26)"
+            "Hibernian 1x2 Rangers (Escócia): Rangers DNB (@1.24) ➔ HIT",
+            "Venezia 2x1 Sassuolo (Serie A): Total Menos de 3.5 Gols (@1.26) ➔ HIT"
           ]
         }
       ]
@@ -47,12 +63,14 @@
     "day": 2,
     "targetDays": 30,
     "stake": 13.25,
-    "multiplier": 1.44,
-    "potentialReturn": 19.08,
-    "status": "PENDING",
-    "notes": "Dia 2 do Ciclo Real (R$ 13,25 vindos do Leverkusen 3x1!). Isolamento total no Sevilla (5º colocado em grande fase: 8x1 na Copa + 4x2 na Real Sociedad) em casa contra o lanterna Málaga (20º com apenas 5 pontos e zero vitórias fora).",
+    "multiplier": 1.45,
+    "potentialReturn": 19.21,
+    "actualReturn": 19.21,
+    "couponId": "92027063393",
+    "status": "HIT",
+    "notes": "100% GREEN MASSACRANTE NO DIA 2 REAL! Sevilla 6x1 Málaga (Cupom 92027063393 @1.45 -> R$ 19,21)! Avança para o Dia 3 Real com R$ 19,21!",
     "legs": [
-      "Sevilla x Málaga (17:00 BRT - La Liga): Sevilla Vence (W1 @1.44)"
+      "Sevilla 6x1 Málaga (La Liga): Sevilla Vence (W1 @1.45) ➔ HIT"
     ]
   }
 }

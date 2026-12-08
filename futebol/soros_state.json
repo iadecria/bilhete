@@ -3,8 +3,8 @@
   "mode": "LIVE_REAL_CYCLE_1",
   "startDate": "2026-12-05",
   "initialStake": 10.0,
-  "currentStake": 13.25,
-  "currentDay": 2,
+  "currentStake": 19.21,
+  "currentDay": 3,
   "targetDays": 30,
   "status": "ACTIVE",
   "vaultProfit": 0.0,
@@ -483,6 +483,19 @@
       "actualReturn": 13.25,
       "status": "HIT",
       "notes": "100% GREEN NO DIA 1 DO CICLO REAL! Cupom Melbet 91897176253 pago com odd real @1.325 (R$ 10,00 -> R$ 13,25)! Avança para o Dia 2 Real com R$ 13,25!"
+    },
+    {
+      "day": 2,
+      "cycle": "LIVE_REAL_CYCLE_1",
+      "date": "2026-12-07",
+      "couponId": "92027063393",
+      "stakeIn": 13.25,
+      "selection": "Sevilla x Málaga (Sevilla Vence W1 @1.45 — La Liga / Melbet Real)",
+      "odd": 1.45,
+      "potentialReturn": 19.21,
+      "actualReturn": 19.21,
+      "status": "HIT",
+      "notes": "100% GREEN MASSACRANTE NO DIA 2 REAL! Sevilla 6x1 Málaga (Cupom 92027063393 @1.45 -> R$ 19,21)! 2/2 no Ciclo Real (+92,1% em 2 dias) — avança para o Dia 3 Real com R$ 19,21!"
     }
   ]
 }
