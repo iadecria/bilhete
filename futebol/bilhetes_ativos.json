@@ -8,17 +8,18 @@
     "safeStake": 15.0,
     "supremoStake": 5.0,
     "attackStake": 3.0,
-    "improvavelStake": 2.0,
-    "totalRegularGrade": 25.0,
+    "improvavelStake": 0.0,
+    "totalRegularGrade": 23.0,
     "sorosIsolatedStake": 19.21
   },
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO V7.8 — TRIPLA DE GOLS CHAMPIONS (ZERO W1 SECO ARRISCADO)",
+    "name": "⭐ BILHETE SUPREMO V7.8 — TRIPLA DE GOLS CHAMPIONS (ODDS REAIS MELBET)",
     "type": "FILE_DO_DIA",
     "sport": "Futebol",
-    "multiplierGlobal": 1.87,
+    "couponId": "92054652917",
+    "multiplierGlobal": 1.305,
     "stake": 5.0,
-    "potentialReturn": 9.35,
+    "potentialReturn": 6.52,
     "status": "PENDING",
     "selections": [
       {
@@ -48,9 +49,10 @@
     {
       "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.8 (Stop Points com DNB / Zero Sobreposição)",
       "type": "SAFE",
+      "couponId": "92054619385",
       "stake": 15.0,
-      "multiplier": 1.95,
-      "potentialReturn": 29.25,
+      "multiplier": 1.566,
+      "potentialReturn": 23.49,
       "status": "PENDING",
       "stopPoints": [
         {
@@ -75,9 +77,10 @@
     {
       "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.8 (Chuva de Gols Champions)",
       "type": "ATTACK",
+      "couponId": "92054662591",
       "stake": 3.0,
-      "multiplier": 3.77,
-      "potentialReturn": 11.31,
+      "multiplier": 2.477,
+      "potentialReturn": 7.43,
       "status": "PENDING",
       "legs": [
         "FC Barcelona x Manchester City (17:00 BRT): Total Mais de 2.5 Gols (@1.50)",
@@ -109,13 +112,14 @@
     "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 3 DE 30 [ISOLADO ALLIANZ ARENA]",
     "day": 3,
     "targetDays": 30,
+    "couponId": "92054592265",
     "stake": 19.21,
-    "multiplier": 1.26,
-    "potentialReturn": 24.20,
+    "multiplier": 1.182,
+    "potentialReturn": 22.71,
     "status": "PENDING",
-    "notes": "Dia 3 do Ciclo Real (2/2 após Leverkusen 3x1 e Sevilla 6x1!). Isolamento total na Allianz Arena: Bayern invicto há 40 jogos em casa na fase de liga da Champions contra o Slavia Praga. (Alternativa se odd estiver baixa na Melbet: Villarreal W1 @1.28 às 14:45).",
+    "notes": "Dia 3 do Ciclo Real (2/2 após Leverkusen 3x1 e Sevilla 6x1!). Cupom real Melbet 92054592265 @1.182 (R$ 19,21 -> R$ 22,71) em Bayern Vence & +1.5 (opção conservadora rumo ao Cofre do Dia 5!).",
     "legs": [
-      "FC Bayern de Munique x SK Slavia Praga (17:00 BRT - Champions League): Bayern Vence & Mais de 1.5 Gols (@1.26)"
+      "FC Bayern de Munique x SK Slavia Praga (17:00 BRT - Champions League): Bayern Vence & Mais de 1.5 Gols (@1.182)"
     ]
   }
 }
