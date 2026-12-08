@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "sport": "Basquete (NBA - Regular Season)",
-  "snapshotId": "FAS_BASKETBALL_2026-12-07_V2_2_PAPER_TRADING_MONDAY",
-  "mode": "PAPER_TRADING_V2_2_SHORT_SLATE",
+  "snapshotId": "FAS_BASKETBALL_2026-12-08_V2_2_PAPER_TRADING",
+  "mode": "PAPER_TRADING_V2_2_INJURY_GATED",
   "status": "ACTIVE",
-  "notes": "MODO ACOMPANHAMENTO / PAPER TRADING NBA (SEM DINHEIRO REAL) — SEGUNDA 07/12 (4 JOGOS): Vetados Warriors (Curry Questionable), Raptors (Barnes/Quickley Day-to-Day) e Hornets (Knueppel/Schröder fora). Acompanhamento focado no mandante saudável Chicago Bulls vs Brooklyn Nets.",
+  "notes": "MODO ACOMPANHAMENTO / PAPER TRADING NBA (SEM DINHEIRO REAL) — TERÇA 08/12: Reiniciando teste simulado no Dia 1 (após sequência 4/4 encerrada em Nets 118x91 Bulls). Foco no Boston Celtics (Clean Injury Report) vs Atlanta Hawks sem C.J. McCollum e Mouhamed Gueye.",
   "supremoTicket": {
-    "name": "⭐ SUPREMO NBA — SUSPENSO (SHORT SLATE PAPER TRADING)",
-    "type": "SUSPENDED_SHORT_SLATE",
+    "name": "⭐ SUPREMO NBA — SUSPENSO (PAPER TRADING COMPACTO)",
+    "type": "SUSPENDED_PAPER",
     "sport": "Basquete",
     "multiplierGlobal": 0.0,
     "stake": 0.0,
@@ -16,23 +16,23 @@
   },
   "safeTicket": {
     "name": "🛡️ SAFE NBA — SUSPENSA (PAPER TRADING)",
-    "type": "SUSPENDED_SHORT_SLATE",
+    "type": "SUSPENDED_PAPER",
     "multiplier": 0.0,
     "stake": 0.0,
     "status": "SUSPENDED",
     "stopPoints": []
   },
   "sorosTicket": {
-    "name": "🎯 DESAFIO SOROS BASQUETE — PAPER TRADING [SEGUNDA 07/12]",
-    "type": "SOROS_PAPER_TRADING",
-    "currentDay": 4,
-    "stake": 24.07,
-    "multiplier": 1.36,
-    "potentialReturn": 32.74,
+    "name": "🎯 DESAFIO SOROS BASQUETE — PAPER TRADING / DIA 1 [BOSTON CLEAN INJURY REPORT]",
+    "type": "SOROS_DAY_1_PAPER",
+    "currentDay": 1,
+    "stake": 10.0,
+    "multiplier": 1.34,
+    "potentialReturn": 13.40,
     "status": "PENDING",
-    "notes": "Acompanhamento sem dinheiro real (aguardando resultado final de Kings @ Nuggets de 06/12 para atualizar o saldo simulado). Chicago Bulls mandante saudável vs Brooklyn Nets.",
+    "notes": "Acompanhamento sem dinheiro real. Boston Celtics com elenco 100% limpo contra Atlanta Hawks sem C.J. McCollum e Mouhamed Gueye. Pelo Gate 2 (visitante), usamos Spread Positivo Elástico +3.5.",
     "legs": [
-      "Brooklyn Nets @ Chicago Bulls (22:00 BRT): Chicago Bulls Vence (ML @1.36)"
+      "Boston Celtics @ Atlanta Hawks (21:00 BRT): Boston Celtics +3.5 Spread Positivo Elástico (@1.34)"
     ]
   },
   "experimentalTickets": [],

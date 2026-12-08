@@ -1,76 +1,121 @@
 {
-  "date": "2026-12-07",
-  "snapshotId": "FAS_FOOTBALL_2026-12-07_V1_MONDAY_ULTRA_SHORT_SLATE_V7_8",
-  "status": "SETTLED",
-  "mode": "PRODUCTION_V7_8_ULTRA_SHORT_SLATE",
-  "notes": "CONFERE OFICIAL SEGUNDA-FEIRA 07/12/2026: GABARITO 100% NO MODELO (3 DE 3 JOGOS CRAVADOS!). SOROS DIA 2 REAL 100% GREEN (Cupom 92027063393 — Sevilla 6x1 Málaga @1.45 -> R$ 19,21! 2/2 no Ciclo Real!). Na SAFE, ambos os jogos bateram no modelo (Hibernian 1x2 Rangers ✅ + Venezia 2x1 Sassuolo Under 3.5 ✅); o usuário fez cashout preventivo de R$ 14,00 por ter selecionado o jogo da Copa da Liga do dia 13 (perda mínima de -R$ 1,00; lucro líquido real do dia: +R$ 4,96!).",
-  "auditSummary": {
-    "roundResult": "MODELO 100% GREEN (3/3) | SOROS DIA 2 REAL GREEN (R$ 19,21) | LUCRO REAL DO DIA: +R$ 4,96",
-    "sorosDay2Status": "GREEN_CRAVADO_1_DE_1 (Sevilla 6x1 Málaga @1.45 -> R$ 19,21 | 2/2 REAL!)",
-    "sorosNextDay": 3,
-    "sorosNextStake": 19.21,
-    "safeStatus": "MODEL_HIT_2_OF_2 (Rangers 2x1 ✅, Venezia 2x1 Under 3.5 ✅) | USER_CASHED_OUT_R$14 (cupom 92027230057)"
-  },
-  "placaresOficiais": [
-    "Sevilla 6 × 1 Málaga (Sevilla W1 @1.45 ✅)",
-    "Hibernian 1 × 2 Rangers (Rangers DNB @1.24 ✅)",
-    "Venezia 2 × 1 Sassuolo (Total Menos de 3.5 Gols @1.26 ✅)"
-  ],
+  "date": "2026-12-08",
+  "snapshotId": "FAS_FOOTBALL_2026-12-08_V1_CHAMPIONS_MD6_V7_8",
+  "status": "ACTIVE",
+  "mode": "PRODUCTION_V7_8_ANTI_CORRELATION",
+  "notes": "GRADE OFICIAL TERÇA-FEIRA 08/12/2026 — UEFA CHAMPIONS LEAGUE (RODADA 6) [FAS V7.8]: 9 jogos de elite europeia! Zero sobreposição entre Soros, SAFE e Supremo. CICLO REAL SOROS DIA 3 DE 30 (R$ 19,21 — 2/2 no Ciclo Real!) isolado na Allianz Arena (Bayern invicto há 40 jogos em casa na fase de liga vs Slavia Praga). Odds calibradas pela realidade Melbet.",
   "bankrollAllocation": {
     "safeStake": 15.0,
-    "supremoStake": 0.0,
-    "attackStake": 0.0,
-    "improvavelStake": 0.0,
-    "totalRegularGrade": 15.0,
-    "sorosIsolatedStake": 13.25
+    "supremoStake": 5.0,
+    "attackStake": 3.0,
+    "improvavelStake": 2.0,
+    "totalRegularGrade": 25.0,
+    "sorosIsolatedStake": 19.21
   },
   "supremoTicket": {
-    "name": "⭐ BILHETE SUPREMO — SUSPENSO (ULTRA SHORT SLATE DE SEGUNDA-FEIRA)",
-    "type": "SUSPENDED_SHORT_SLATE",
+    "name": "⭐ BILHETE SUPREMO V7.8 — TRIPLA DE GOLS CHAMPIONS (ZERO W1 SECO ARRISCADO)",
+    "type": "FILE_DO_DIA",
     "sport": "Futebol",
-    "multiplierGlobal": 0.0,
-    "stake": 0.0,
-    "status": "SUSPENDED",
-    "selections": []
+    "multiplierGlobal": 1.87,
+    "stake": 5.0,
+    "potentialReturn": 9.35,
+    "status": "PENDING",
+    "selections": [
+      {
+        "match": "Aston Villa x Paris Saint-Germain (17:00 BRT)",
+        "competition": "UEFA Champions League (Rodada 6)",
+        "market": "Total Mais de 1.5 Gols no Jogo",
+        "odd": 1.22,
+        "status": "PENDING"
+      },
+      {
+        "match": "Manchester United x RB Leipzig (17:00 BRT)",
+        "competition": "UEFA Champions League (Rodada 6)",
+        "market": "Total Mais de 1.5 Gols no Jogo",
+        "odd": 1.20,
+        "status": "PENDING"
+      },
+      {
+        "match": "AS Roma x Sporting CP (17:00 BRT)",
+        "competition": "UEFA Champions League (Rodada 6)",
+        "market": "Total Mais de 1.5 Gols no Jogo",
+        "odd": 1.28,
+        "status": "PENDING"
+      }
+    ]
   },
   "structuredTickets": [
     {
-      "name": "🛡️ MÚLTIPLA 1 — SAFE ULTRA-ENXUTA V7.8 (Dupla Limpa com DNB / Zero Sobreposição)",
+      "name": "🛡️ MÚLTIPLA 1 — SAFE ENXUTA V7.8 (Stop Points com DNB / Zero Sobreposição)",
       "type": "SAFE",
       "stake": 15.0,
-      "multiplier": 1.56,
-      "potentialReturn": 23.40,
-      "actualReturn": 14.0,
-      "couponId": "92027230057",
-      "status": "CASHED_OUT_MODEL_HIT",
-      "notes": "Modelo cravou 2/2 (Hibernian 1x2 Rangers ✅ + Venezia 2x1 Sassuolo Under 3.5 ✅). Usuário vendeu o cupom por R$ 14,00 (-R$ 1,00) ao notar que havia clicado no Rangers da Copa do dia 13.",
+      "multiplier": 1.95,
+      "potentialReturn": 29.25,
+      "status": "PENDING",
       "stopPoints": [
         {
-          "stop": "Dupla Única Limpa (@1.56 — Saída Oficial)",
+          "stop": "Stop Point 1 (Dupla Âncora Champions @1.56)",
           "subtotalOdd": 1.56,
           "potentialReturn": 23.40,
-          "status": "HIT",
           "legs": [
-            "Hibernian 1x2 Rangers (Escócia): Rangers DNB (@1.24) ➔ HIT",
-            "Venezia 2x1 Sassuolo (Serie A): Total Menos de 3.5 Gols (@1.26) ➔ HIT"
+            "Villarreal CF x Sabah FC (14:45 BRT - Champions League): Villarreal Vence (W1 @1.28)",
+            "FC Barcelona x Manchester City (17:00 BRT - Champions League): Total Mais de 1.5 Gols (@1.22)"
+          ]
+        },
+        {
+          "stop": "Stop Point 2 — EXPANSÃO COM DNB (@1.95)",
+          "subtotalOdd": 1.95,
+          "potentialReturn": 29.25,
+          "legs": [
+            "Stop Point 1 + SSC Napoli x Club Brugge (17:00 BRT - Champions League): Napoli Empate Anula Aposta (DNB / Handicap 1 (0) @1.25)"
           ]
         }
+      ]
+    },
+    {
+      "name": "🚀 MÚLTIPLA 2 — SUPER ATAQUE V7.8 (Chuva de Gols Champions)",
+      "type": "ATTACK",
+      "stake": 3.0,
+      "multiplier": 3.77,
+      "potentialReturn": 11.31,
+      "status": "PENDING",
+      "legs": [
+        "FC Barcelona x Manchester City (17:00 BRT): Total Mais de 2.5 Gols (@1.50)",
+        "Aston Villa x Paris Saint-Germain (17:00 BRT): Total Mais de 2.5 Gols (@1.62)",
+        "Manchester United x RB Leipzig (17:00 BRT): Total Mais de 2.5 Gols (@1.55)"
+      ]
+    },
+    {
+      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.8 (Sistema 6/8 na Melbet)",
+      "type": "IMPROVAVEL",
+      "stake": 2.0,
+      "multiplier": 27.40,
+      "potentialReturn": 54.80,
+      "status": "PENDING",
+      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8'. 8 seleções exclusivas da UEFA Champions League.",
+      "legs": [
+        "Villarreal x Sabah: Villarreal Vence & Mais de 1.5 Gols (@1.45)",
+        "Bayern de Munique x Slavia Praga: Bayern Handicap (-1.5) (@1.45)",
+        "Barcelona x Manchester City: Total Mais de 2.5 Gols (@1.50)",
+        "Aston Villa x PSG: Total Mais de 2.5 Gols (@1.62)",
+        "Manchester United x RB Leipzig: Total Mais de 2.5 Gols (@1.55)",
+        "AS Roma x Sporting CP: Total Mais de 2.5 Gols (@1.75)",
+        "SSC Napoli x Club Brugge: Napoli Vence (W1 @1.58)",
+        "Viking FK x Feyenoord: Total Mais de 1.5 Gols (@1.25)"
       ]
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 2 DE 30 [ISOLADO LA LIGA]",
-    "day": 2,
+    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 3 DE 30 [ISOLADO ALLIANZ ARENA]",
+    "day": 3,
     "targetDays": 30,
-    "stake": 13.25,
-    "multiplier": 1.45,
-    "potentialReturn": 19.21,
-    "actualReturn": 19.21,
-    "couponId": "92027063393",
-    "status": "HIT",
-    "notes": "100% GREEN MASSACRANTE NO DIA 2 REAL! Sevilla 6x1 Málaga (Cupom 92027063393 @1.45 -> R$ 19,21)! Avança para o Dia 3 Real com R$ 19,21!",
+    "stake": 19.21,
+    "multiplier": 1.26,
+    "potentialReturn": 24.20,
+    "status": "PENDING",
+    "notes": "Dia 3 do Ciclo Real (2/2 após Leverkusen 3x1 e Sevilla 6x1!). Isolamento total na Allianz Arena: Bayern invicto há 40 jogos em casa na fase de liga da Champions contra o Slavia Praga. (Alternativa se odd estiver baixa na Melbet: Villarreal W1 @1.28 às 14:45).",
     "legs": [
-      "Sevilla 6x1 Málaga (La Liga): Sevilla Vence (W1 @1.45) ➔ HIT"
+      "FC Bayern de Munique x SK Slavia Praga (17:00 BRT - Champions League): Bayern Vence & Mais de 1.5 Gols (@1.26)"
     ]
   }
 }
