@@ -10,9 +10,10 @@
   "vaultProfit": 0.0,
   "notes": "Ciclo Real 1 encerrado no Dia 3 pela zebra histórica Bayern 3x5 Slavia Praga (quebrou invencibilidade de 40 jogos em casa na Champions). Perda real de capital próprio: R$ 10,00. Pronto para iniciar Ciclo Real 2 no Dia 1 (R$ 10,00).",
   "vaultRules": {
-    "day5Lock": 10.0,
-    "day7Lock": 20.0,
-    "description": "No Dia 5, saca a stake inicial de R$ 10,00 para neutralizar o risco. No Dia 7, saca +R$ 20,00 de lucro travado no cofre."
+    "day3Lock": 10.0,
+    "day6Lock": 20.0,
+    "minOddFloor": 1.30,
+    "description": "Regra V8.0 (Cofre Antecipado): Ao vencer o Dia 3 (~R$ 25+), saca imediatamente a stake inicial de R$ 10,00 para o Cofre (Risco Zero já no Dia 4!). No Dia 6, saca +R$ 20,00 de lucro travado. Piso mínimo de odd real: @1.30."
   },
   "history": [
     {
