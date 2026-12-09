@@ -1,14 +1,14 @@
 {
   "project": "FAS 3 - DESAFIO SOROS 30 DIAS",
-  "mode": "LIVE_REAL_CYCLE_1",
-  "startDate": "2026-12-05",
+  "mode": "LIVE_REAL_CYCLE_2",
+  "startDate": "2026-12-08",
   "initialStake": 10.0,
-  "currentStake": 19.21,
-  "currentDay": 3,
+  "currentStake": 10.0,
+  "currentDay": 1,
   "targetDays": 30,
   "status": "ACTIVE",
   "vaultProfit": 0.0,
-  "notes": "Início oficial do Ciclo Real com banca própria em 05/12/2026 (Dia 1 = R$ 10,00). Entradas anteriores em 'history' correspondem à fase de backtest/validação.",
+  "notes": "Ciclo Real 1 encerrado no Dia 3 pela zebra histórica Bayern 3x5 Slavia Praga (quebrou invencibilidade de 40 jogos em casa na Champions). Perda real de capital próprio: R$ 10,00. Pronto para iniciar Ciclo Real 2 no Dia 1 (R$ 10,00).",
   "vaultRules": {
     "day5Lock": 10.0,
     "day7Lock": 20.0,
@@ -496,6 +496,20 @@
       "actualReturn": 19.21,
       "status": "HIT",
       "notes": "100% GREEN MASSACRANTE NO DIA 2 REAL! Sevilla 6x1 Málaga (Cupom 92027063393 @1.45 -> R$ 19,21)! 2/2 no Ciclo Real (+92,1% em 2 dias) — avança para o Dia 3 Real com R$ 19,21!"
+    },
+    {
+      "day": 3,
+      "cycle": "LIVE_REAL_CYCLE_1",
+      "date": "2026-12-08",
+      "couponId": "92054592265",
+      "stakeIn": 19.21,
+      "selection": "FC Bayern de Munique x SK Slavia Praga (Bayern Vence & Mais de 1.5 Gols @1.182 — Melbet Real)",
+      "odd": 1.182,
+      "potentialReturn": 22.71,
+      "actualReturn": 0.0,
+      "status": "MISS",
+      "missAudit": "STATISTICAL_VARIANCE / HISTORICAL_UPSET",
+      "missReason": "Zebra histórica do século na Allianz Arena: Bayern 3x5 Slavia Praga (quebrou invencibilidade de 40 jogos em casa na fase de liga da Champions). Perda real de capital próprio: R$ 10,00. Reinicia Ciclo Real 2 no Dia 1 (R$ 10,00)."
     }
   ]
 }

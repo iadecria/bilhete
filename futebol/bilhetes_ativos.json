@@ -1,9 +1,28 @@
 {
   "date": "2026-12-08",
   "snapshotId": "FAS_FOOTBALL_2026-12-08_V1_CHAMPIONS_MD6_V7_8",
-  "status": "ACTIVE",
+  "status": "SETTLED",
   "mode": "PRODUCTION_V7_8_ANTI_CORRELATION",
-  "notes": "GRADE OFICIAL TERÇA-FEIRA 08/12/2026 — UEFA CHAMPIONS LEAGUE (RODADA 6) [FAS V7.8]: 9 jogos de elite europeia! Zero sobreposição entre Soros, SAFE e Supremo. CICLO REAL SOROS DIA 3 DE 30 (R$ 19,21 — 2/2 no Ciclo Real!) isolado na Allianz Arena (Bayern invicto há 40 jogos em casa na fase de liga vs Slavia Praga). Odds calibradas pela realidade Melbet.",
+  "notes": "CONFERE OFICIAL 08/12/2026 (CHAMPIONS LEAGUE RODADA 6): SAFE 100% GREEN CRAVADA (Cupom 92054619385 @1.566 -> R$ 23,49!), cobrindo 100% da Grade Regular (R$ 23,00) e fechando a Grade Regular NO AZUL (+R$ 0,49)! No Soros Dia 3 Real, zebra histórica do século na Allianz Arena: Bayern 3x5 Slavia Praga (quebrou série de 40 jogos invicto em casa). Soros reinicia no Dia 1 (R$ 10,00).",
+  "auditSummary": {
+    "roundResult": "SAFE 100% GREEN (R$ 23,49 -> GRADE REGULAR NO AZUL +R$ 0,49!) | SOROS MISS NA ZEBRA BAYERN 3x5 SLAVIA",
+    "safeStatus": "GREEN_TOTAL_3_DE_3 (Villarreal 4x2 ✅, Barça 2x1 City ✅, Napoli 2x1 Brugge ✅ -> R$ 23,49!)",
+    "sorosDay3Status": "MISS_HISTORICAL_UPSET (Bayern 3x5 Slavia Praga -> Reset Dia 1 R$ 10,00)",
+    "sorosNextDay": 1,
+    "sorosNextStake": 10.0,
+    "supremoStatus": "MISS (2/3: Villa 1x1 PSG ✅, Man Utd 1x1 Leipzig ✅, Roma 0x0 Sporting ❌)",
+    "attackStatus": "MISS (1/3: Barça 2x1 City ✅; Villa 1x1 ❌, Man Utd 1x1 ❌)"
+  },
+  "placaresOficiais": [
+    "Villarreal 4 × 2 Sabah (Villarreal W1 ✅)",
+    "Barcelona 2 × 1 Manchester City (Over 1.5 ✅, Over 2.5 ✅)",
+    "Napoli 2 × 1 Club Brugge (Napoli DNB ✅)",
+    "Bayern Munich 3 × 5 Slavia Prague (Zebra histórica: Bayern perdeu em casa ❌)",
+    "Aston Villa 1 × 1 Paris Saint-Germain (Over 1.5 ✅; Over 2.5 ❌)",
+    "Manchester United 1 × 1 RB Leipzig (Over 1.5 ✅; Over 2.5 ❌)",
+    "AS Roma 0 × 0 Sporting CP (Over 1.5 ❌)",
+    "Viking 3 × 2 Feyenoord (Over 1.5 ✅)"
+  ],
   "bankrollAllocation": {
     "safeStake": 15.0,
     "supremoStake": 5.0,
@@ -20,29 +39,12 @@
     "multiplierGlobal": 1.305,
     "stake": 5.0,
     "potentialReturn": 6.52,
-    "status": "PENDING",
+    "actualReturn": 0.0,
+    "status": "MISS",
     "selections": [
-      {
-        "match": "Aston Villa x Paris Saint-Germain (17:00 BRT)",
-        "competition": "UEFA Champions League (Rodada 6)",
-        "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.22,
-        "status": "PENDING"
-      },
-      {
-        "match": "Manchester United x RB Leipzig (17:00 BRT)",
-        "competition": "UEFA Champions League (Rodada 6)",
-        "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.20,
-        "status": "PENDING"
-      },
-      {
-        "match": "AS Roma x Sporting CP (17:00 BRT)",
-        "competition": "UEFA Champions League (Rodada 6)",
-        "market": "Total Mais de 1.5 Gols no Jogo",
-        "odd": 1.28,
-        "status": "PENDING"
-      }
+      { "match": "Aston Villa x PSG", "market": "Total Mais de 1.5 Gols", "status": "HIT", "score": "1x1" },
+      { "match": "Man United x RB Leipzig", "market": "Total Mais de 1.5 Gols", "status": "HIT", "score": "1x1" },
+      { "match": "AS Roma x Sporting CP", "market": "Total Mais de 1.5 Gols", "status": "MISS", "score": "0x0" }
     ]
   },
   "structuredTickets": [
@@ -53,25 +55,12 @@
       "stake": 15.0,
       "multiplier": 1.566,
       "potentialReturn": 23.49,
-      "status": "PENDING",
-      "stopPoints": [
-        {
-          "stop": "Stop Point 1 (Dupla Âncora Champions @1.56)",
-          "subtotalOdd": 1.56,
-          "potentialReturn": 23.40,
-          "legs": [
-            "Villarreal CF x Sabah FC (14:45 BRT - Champions League): Villarreal Vence (W1 @1.28)",
-            "FC Barcelona x Manchester City (17:00 BRT - Champions League): Total Mais de 1.5 Gols (@1.22)"
-          ]
-        },
-        {
-          "stop": "Stop Point 2 — EXPANSÃO COM DNB (@1.95)",
-          "subtotalOdd": 1.95,
-          "potentialReturn": 29.25,
-          "legs": [
-            "Stop Point 1 + SSC Napoli x Club Brugge (17:00 BRT - Champions League): Napoli Empate Anula Aposta (DNB / Handicap 1 (0) @1.25)"
-          ]
-        }
+      "actualReturn": 23.49,
+      "status": "HIT",
+      "legs": [
+        "Villarreal 4x2 Sabah: Villarreal Vence W1 ➔ HIT",
+        "Barcelona 2x1 Man City: Total Mais de 1.5 Gols ➔ HIT",
+        "Napoli 2x1 Club Brugge: Napoli DNB ➔ HIT"
       ]
     },
     {
@@ -81,45 +70,28 @@
       "stake": 3.0,
       "multiplier": 2.477,
       "potentialReturn": 7.43,
-      "status": "PENDING",
+      "actualReturn": 0.0,
+      "status": "MISS",
       "legs": [
-        "FC Barcelona x Manchester City (17:00 BRT): Total Mais de 2.5 Gols (@1.50)",
-        "Aston Villa x Paris Saint-Germain (17:00 BRT): Total Mais de 2.5 Gols (@1.62)",
-        "Manchester United x RB Leipzig (17:00 BRT): Total Mais de 2.5 Gols (@1.55)"
-      ]
-    },
-    {
-      "name": "🎲 MÚLTIPLA 5 — O IMPROVÁVEL V7.8 (Sistema 6/8 na Melbet)",
-      "type": "IMPROVAVEL",
-      "stake": 2.0,
-      "multiplier": 27.40,
-      "potentialReturn": 54.80,
-      "status": "PENDING",
-      "notes": "Marcar no carrinho Melbet como 'Sistema 6/8'. 8 seleções exclusivas da UEFA Champions League.",
-      "legs": [
-        "Villarreal x Sabah: Villarreal Vence & Mais de 1.5 Gols (@1.45)",
-        "Bayern de Munique x Slavia Praga: Bayern Handicap (-1.5) (@1.45)",
-        "Barcelona x Manchester City: Total Mais de 2.5 Gols (@1.50)",
-        "Aston Villa x PSG: Total Mais de 2.5 Gols (@1.62)",
-        "Manchester United x RB Leipzig: Total Mais de 2.5 Gols (@1.55)",
-        "AS Roma x Sporting CP: Total Mais de 2.5 Gols (@1.75)",
-        "SSC Napoli x Club Brugge: Napoli Vence (W1 @1.58)",
-        "Viking FK x Feyenoord: Total Mais de 1.5 Gols (@1.25)"
+        "Barcelona 2x1 Man City: Total Mais de 2.5 Gols ➔ HIT",
+        "Aston Villa 1x1 PSG: Total Mais de 2.5 Gols ➔ MISS",
+        "Man United 1x1 RB Leipzig: Total Mais de 2.5 Gols ➔ MISS"
       ]
     }
   ],
   "sorosTicket": {
-    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 3 DE 30 [ISOLADO ALLIANZ ARENA]",
+    "name": "🔥 DESAFIO SOROS FAS 30 DIAS — CICLO REAL / DIA 3 DE 30 [ZEBRA HISTÓRICA BAYERN 3x5]",
     "day": 3,
     "targetDays": 30,
     "couponId": "92054592265",
     "stake": 19.21,
     "multiplier": 1.182,
     "potentialReturn": 22.71,
-    "status": "PENDING",
-    "notes": "Dia 3 do Ciclo Real (2/2 após Leverkusen 3x1 e Sevilla 6x1!). Cupom real Melbet 92054592265 @1.182 (R$ 19,21 -> R$ 22,71) em Bayern Vence & +1.5 (opção conservadora rumo ao Cofre do Dia 5!).",
+    "actualReturn": 0.0,
+    "status": "MISS",
+    "notes": "Zebra histórica na Allianz Arena: Bayern 3x5 Slavia Praga (encerrou série de 40 jogos invicto em casa na Champions). Reinicia Ciclo Real 2 no Dia 1 com R$ 10,00.",
     "legs": [
-      "FC Bayern de Munique x SK Slavia Praga (17:00 BRT - Champions League): Bayern Vence & Mais de 1.5 Gols (@1.182)"
+      "Bayern Munich 3x5 Slavia Praga: Bayern Vence & Mais de 1.5 Gols (@1.182) ➔ MISS"
     ]
   }
 }
